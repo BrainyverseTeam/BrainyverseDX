@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "93f06c00-9948-47d7-8fea-e72df4c82507",
+  "name": "city2",
+  "symbol": "bg_city2",
+  "tileColors": "",
+  "filename": "city2.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288,
+  "autoColor": true
+}

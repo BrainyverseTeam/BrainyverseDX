@@ -1,0 +1,137 @@
+{
+  "_resourceType": "script",
+  "id": "cbca4cc6-aff5-470b-b801-7b320942ac2d",
+  "name": "Buttons",
+  "description": "Save Button",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_1",
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "23"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "1e42b064-8d78-4487-89aa-15e6fce9a5d3"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "$self$",
+                    "speed": 1
+                  },
+                  "id": "cb99554a-a1dc-480a-bb88-bf1a2754149a"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "23",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "f24a707a-e672-49b2-ae0a-12047c34e650"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "$self$",
+                    "speed": 2
+                  },
+                  "id": "5318f004-5531-40e8-86d8-35a1c5228865"
+                }
+              ]
+            },
+            "id": "29b66232-0031-4960-ba6c-6d99b30975f2"
+          }
+        ]
+      },
+      "id": "0a1bfa2e-1e6a-40e4-a1d0-1c571af0c638"
+    },
+    {
+      "command": "EVENT_TEXT_SET_SOUND_EFFECT",
+      "args": {
+        "type": "tone",
+        "pitch": 4,
+        "frequency": 150,
+        "duration": 0.04,
+        "effect": 0
+      },
+      "id": "37cdbf21-90da-403f-9fac-e54ef1040f3e"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "start"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_PUSH_STATE",
+            "args": {},
+            "id": "5d030503-4c59-4869-8e93-fb5d6efd5228"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "c1396400-2de4-467e-93f4-30236894de89",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "e1282583-4ba8-4909-8db9-3baa69c25394"
+          }
+        ]
+      },
+      "id": "ad0887c0-f48a-449e-8a3e-0dc0294f0efc"
+    }
+  ]
+}

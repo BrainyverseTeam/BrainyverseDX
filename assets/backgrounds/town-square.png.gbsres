@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "5a32889f-d0c8-4b3e-96e5-5fc2720210b2",
+  "name": "town-square",
+  "symbol": "bg_town_square",
+  "tileColors": "005a0+",
+  "filename": "town-square.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288,
+  "autoColor": true
+}

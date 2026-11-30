@@ -1,0 +1,80 @@
+{
+  "_resourceType": "scene",
+  "id": "4e46aeaa-eef3-42e9-9e98-603a36bec29b",
+  "_index": 22,
+  "name": "Stats",
+  "backgroundId": "7308c2af-7e02-4569-909b-a9e438359671",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_23",
+  "x": 1440,
+  "y": 72,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "69d0b405-39a8-4d61-8dc3-2d908ee20736"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "9edc3e81-b3d8-4e9c-84cb-63d86c465527"
+      },
+      "id": "a0f2a527-6456-4f63-a1b4-3ca8578ebeb9"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "Name: Brainy\nMoney: $%D5$01$",
+        "x": 0,
+        "y": 0,
+        "location": "background"
+      },
+      "id": "f2616db8-8963-47b4-b29a-ef38f54a7c61"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "c1396400-2de4-467e-93f4-30236894de89",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "e7f2cb90-912e-4689-8020-cf3846ff4ad4"
+          }
+        ]
+      },
+      "id": "e02103d3-da1c-47b8-9ab3-97b67c636c57"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

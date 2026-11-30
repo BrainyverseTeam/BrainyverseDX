@@ -1,0 +1,196 @@
+{
+  "_resourceType": "actor",
+  "id": "06efca8c-e7c1-43f6-b5d0-7be3ea51981a",
+  "name": "Chest",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d37671d0-2847-4de8-91a9-921bc0b3873e",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
+  "prefabScriptOverrides": {
+    "84b48fca-f720-474e-bdc6-f0236a46104f": {
+      "id": "84b48fca-f720-474e-bdc6-f0236a46104f",
+      "args": {
+        "text": [
+          "Gained random \ncrap!"
+        ]
+      }
+    },
+    "a470983e-b490-48eb-9349-8e6799049a02": {
+      "id": "a470983e-b490-48eb-9349-8e6799049a02",
+      "args": {
+        "variable": "20",
+        "value": {
+          "type": "true"
+        }
+      }
+    },
+    "45f6c81e-1003-4519-80e9-849edb503d3f": {
+      "id": "45f6c81e-1003-4519-80e9-849edb503d3f",
+      "args": {
+        "text": [
+          "Hey! Get out of my\nstuff!"
+        ]
+      }
+    }
+  },
+  "symbol": "actor_96",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "The chest is \nempty!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "1ff52775-25ac-41ad-8121-f2b6fe88d88f",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Open",
+              "loopAnim": true
+            },
+            "id": "56e1ca98-642f-4a79-9b22-90e70367316b",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "ab6a9155-f3fd-4950-a931-122c09382375",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "20",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "0a563dc2-0c44-4ae0-b8b8-8e5240be81d4"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "You got random crap!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "646eb6d5-6583-4a33-8e73-495a72c5c780"
+          }
+        ]
+      },
+      "id": "113fd531-f5ee-48fc-9279-1294e9ab05a1"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_STATE",
+            "args": {
+              "actorId": "$self$",
+              "spriteStateId": "Open",
+              "loopAnim": true
+            },
+            "id": "08d900e2-2fc2-49e4-b643-ec1bb46dfb04",
+            "children": {}
+          }
+        ],
+        "false": []
+      },
+      "id": "66236c73-d41a-49e0-b8c3-720a8381adc3"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 14,
+  "y": 6,
+  "_index": 1
+}

@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "21782eca-2478-4046-b1d9-b42b4ed530bf",
+  "_index": 43,
+  "name": "Void 2",
+  "backgroundId": "d249af56-a827-49e3-8313-d5d75cd4ea3b",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "005a0+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_44",
+  "x": 1704,
+  "y": 568,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "60cf6e0f-bd4d-4980-8b3b-007a29e4a1d2"
+      },
+      "id": "c81ab888-c606-4d1c-b1b0-0d7f54f2fec6"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "e69c1396-7fca-459c-a5e4-6624e2cd07cd"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

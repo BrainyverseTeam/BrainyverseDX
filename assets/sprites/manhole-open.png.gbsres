@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "44f37c9e-6c37-4b6a-aa09-2dc8c457c755",
+  "name": "manhole-open",
+  "symbol": "sprite_manhole_open",
+  "states": [
+    {
+      "id": "21f4353c-c0bb-4b7c-91a2-5335ca625d0d",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "5e654206-b545-4b64-b01d-da021e462b49",
+          "frames": [
+            {
+              "id": "887a86d1-1b41-454b-9702-a1b31c12883d",
+              "tiles": [
+                {
+                  "id": "be1ea3cd-6d20-4e66-8ce0-0350d01e05de",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "63c00a06-df43-4cac-a84c-94490496f290",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f1fc9161-6bc2-47be-9957-de18ebc22a29",
+          "frames": [
+            {
+              "id": "ffdbbc9e-1cfe-46a6-8da4-b32963f2ca51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ffdfe0d-1d99-4a03-99ae-61166b6cc7d8",
+          "frames": [
+            {
+              "id": "854b514e-2950-44eb-8d9f-93675203e27c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "874c803a-1c33-4610-90c1-d2113be169c1",
+          "frames": [
+            {
+              "id": "c1d59fb1-e7e5-4a05-a46a-4d5a365d0c54",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "373a3b1a-b8df-4a09-9e2a-83dae8918b2d",
+          "frames": [
+            {
+              "id": "7d56fc7e-2695-4196-abaa-48a0a8543539",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b8e2848-b77a-41e6-bd89-f26534dbca63",
+          "frames": [
+            {
+              "id": "1e03bc7c-1d32-4372-baf8-585ef2fff326",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54b356ec-fb15-4473-90c3-da0c0ac1c70e",
+          "frames": [
+            {
+              "id": "d945c223-7acf-4e8e-9f9c-ffcc2e830512",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1fa4b37e-9dcc-4004-a40e-dd35abeac962",
+          "frames": [
+            {
+              "id": "5147bede-c8df-461e-b088-6e65d4ce358f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "manhole-open.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "77b84e7e0c562378eeccffaf5a5e9e620eb1c68d"
+}

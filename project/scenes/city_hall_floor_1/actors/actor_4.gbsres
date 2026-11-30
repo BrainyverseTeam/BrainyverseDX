@@ -1,0 +1,103 @@
+{
+  "_resourceType": "actor",
+  "id": "3f61dc19-7221-4a5d-8eec-928fad10c2d7",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d6298606-77b6-4511-8c80-b50e699de613",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_106",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "21"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Well...she's gone...\nBut I like it here. \nI'll stay."
+              ],
+              "__section": "text",
+              "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "593f97bd-0601-43c0-855b-9b02c8c9cc9e"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I can't get in...I \ndon't have an \nappointment..."
+              ],
+              "__section": "text",
+              "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "9f9cf246-2a8b-4be2-b07c-f958b1022d72"
+          }
+        ]
+      },
+      "id": "3abcfea2-479a-4242-871d-8d4c8dea9a80"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 14,
+  "y": 9,
+  "_index": 3
+}

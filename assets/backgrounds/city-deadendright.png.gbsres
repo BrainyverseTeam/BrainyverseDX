@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "bf4aa7ee-fe26-4acb-810d-02c204c080a9",
+  "name": "city-deadendright",
+  "symbol": "bg_city_deadendright",
+  "tileColors": "",
+  "filename": "city-deadendright.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

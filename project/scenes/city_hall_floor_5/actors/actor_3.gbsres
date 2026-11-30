@@ -1,0 +1,56 @@
+{
+  "_resourceType": "actor",
+  "id": "bba8d86f-9e20-47bc-ab8a-f9d0d7feaf17",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "9f93219f-9f9e-4db4-b2e5-d7fd7461d494",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 1,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_117",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I MIGHT HAVE\nDRUNKEN A BIT TOO\nMUCH COFFEE. I'VE\nNEVER THOUGHT SO\nFAST!!! I'M NEVER ",
+          "GONNA STOP\nDRINKING COFFEE!!!!"
+        ],
+        "__section": "text",
+        "avatarId": "e07a7ec6-8e00-466c-975c-44a37becee62",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": true,
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "c0e373ac-a422-439a-874c-cf5980bbfc22"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 4,
+  "y": 2,
+  "_index": 2
+}

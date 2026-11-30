@@ -1,0 +1,55 @@
+{
+  "_resourceType": "actor",
+  "id": "ba27523e-2ae1-4550-9f64-2b28cdd3cec2",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d6298606-77b6-4511-8c80-b50e699de613",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_10",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Where am I? Maybe I \nshould just live here \nnow..."
+        ],
+        "__section": "text",
+        "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "49e69826-c6a9-44e9-9d6c-bf7efbcc6e3d"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 3,
+  "y": 10,
+  "_index": 0
+}

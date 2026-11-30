@@ -1,0 +1,55 @@
+{
+  "_resourceType": "actor",
+  "id": "4171c9c5-b3c4-4043-b5b5-89a9bfd1dd6f",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d6298606-77b6-4511-8c80-b50e699de613",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_92",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "...Good luck..."
+        ],
+        "__section": "text",
+        "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "6594522f-0413-4cbc-a831-e711baadd1e7"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 12,
+  "y": 21,
+  "_index": 0
+}

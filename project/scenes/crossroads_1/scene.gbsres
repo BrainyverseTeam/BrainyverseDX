@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "989d11e2-9842-4e7f-95f7-2faaec9cc3e5",
+  "_index": 14,
+  "name": "Crossroads 1",
+  "backgroundId": "93f06c00-9948-47d7-8fea-e72df4c82507",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f10+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f12+00a0+0f10+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f12+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_15",
+  "x": 968,
+  "y": 872,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "e1764bdb-0fcf-4409-9008-1a4db25a2427"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "884de2c5-abd1-4484-a224-ae22879ad454"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "3d176c5a-0440-4bf4-bf75-196b2c98e29d"
+}

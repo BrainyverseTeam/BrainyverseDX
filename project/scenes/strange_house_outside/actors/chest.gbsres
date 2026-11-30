@@ -1,0 +1,81 @@
+{
+  "_resourceType": "actor",
+  "id": "99c409e1-8f7b-410f-81f1-01e9ec93d6f6",
+  "name": "Chest",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "7c873cfe-8899-4630-ab63-fa5ed326d492",
+  "prefabId": "7d725b82-b766-4817-a07d-24626553c18c",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {
+    "84b48fca-f720-474e-bdc6-f0236a46104f": {
+      "id": "84b48fca-f720-474e-bdc6-f0236a46104f",
+      "args": {
+        "text": [
+          "Gained $50!"
+        ]
+      }
+    },
+    "9f21cc88-1645-45c8-82be-708d835c36f9": {
+      "id": "9f21cc88-1645-45c8-82be-708d835c36f9",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "add",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 50
+          }
+        }
+      }
+    },
+    "a470983e-b490-48eb-9349-8e6799049a02": {
+      "id": "a470983e-b490-48eb-9349-8e6799049a02",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "add",
+          "valueA": {
+            "type": "variable",
+            "value": "1"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 50
+          }
+        }
+      }
+    },
+    "a64ba5f6-8ce4-41b3-baad-fb451fb4ff49": {
+      "id": "a64ba5f6-8ce4-41b3-baad-fb451fb4ff49",
+      "args": {
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 50
+        }
+      }
+    }
+  },
+  "symbol": "actor_95",
+  "script": [],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 5,
+  "y": 6,
+  "_index": 1
+}

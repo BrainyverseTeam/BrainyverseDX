@@ -1,0 +1,45 @@
+{
+  "_resourceType": "scene",
+  "id": "85ab7c7a-2e7e-4a80-85e5-510bdb489662",
+  "_index": 34,
+  "name": "Elevator",
+  "backgroundId": "4b2e67d3-0513-4565-bc76-e918bd3eee7b",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "007c+0fc+008+0fc+008+0f5+002+0f5+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f2+008+0f4+004+0f4+008+0f4+004+0f4+004+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_35",
+  "x": 2520,
+  "y": 1776,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "4d5ba3a7-0de6-4d2b-ba8a-3f251b2993b7"
+    },
+    {
+      "command": "EVENT_MUSIC_STOP",
+      "args": {},
+      "id": "be18062d-a372-4bf7-bab3-0d219f15a653"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

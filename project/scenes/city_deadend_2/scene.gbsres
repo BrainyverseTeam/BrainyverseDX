@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "80ba672e-96b2-4fc3-8625-06e0a7918eca",
+  "_index": 7,
+  "name": "City Deadend 2",
+  "backgroundId": "e9de3873-0df1-4512-8528-259ad4f1909c",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0fa2+0012+0f2+0012+0f2+0012+0f2+0012+0f78+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_8",
+  "x": 168,
+  "y": 304,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "58215d84-e75e-4586-8044-b931f7c6fc49"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "362f69d8-7b67-44c9-b218-185e26d1d5f8"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "3d176c5a-0440-4bf4-bf75-196b2c98e29d"
+}

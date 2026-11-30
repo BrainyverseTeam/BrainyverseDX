@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "7fb1e6e4-85ad-4dde-93f6-4ddc76b6f9c6",
+  "name": "city-deadendup",
+  "symbol": "bg_city_deadendup",
+  "tileColors": "",
+  "filename": "city-deadendup.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

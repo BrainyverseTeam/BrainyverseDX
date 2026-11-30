@@ -1,0 +1,56 @@
+{
+  "_resourceType": "actor",
+  "id": "c073c2de-0b64-4ad6-8f6f-5a851c906ea2",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5c599610-431f-4ce0-b879-ca4ec4e99416",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_60",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I'm not even sure\nwhat we're building\nout here. I'm not \nhere to question. It's\nnot on my job",
+          "description. All I know\nis, it's not \napartments."
+        ],
+        "__section": "text",
+        "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "2a8887ef-6770-4a3c-9b37-563811200c97"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 39,
+  "y": 8,
+  "_index": 12
+}

@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "9ec81214-b553-471e-aaa5-92385929cb39",
+  "_index": 20,
+  "name": "another deadend....",
+  "backgroundId": "705d00e1-c2d3-43d7-afcd-0fb81814cb57",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f8+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0fa8+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_21",
+  "x": 712,
+  "y": 1504,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "c02479c4-3a0b-4be4-818e-2d22786b1fb8"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "ce2da10c-67ec-4e17-92b0-19b8dfcfc46c"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

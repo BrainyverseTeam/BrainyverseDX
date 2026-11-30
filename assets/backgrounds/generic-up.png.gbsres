@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "b7b7d82f-ddd4-4aa3-85af-d8b309bdafe6",
+  "name": "generic-up",
+  "symbol": "bg_generic_up",
+  "tileColors": "",
+  "filename": "generic-up.png",
+  "width": 2,
+  "height": 2,
+  "imageWidth": 16,
+  "imageHeight": 16
+}

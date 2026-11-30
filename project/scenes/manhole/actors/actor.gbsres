@@ -1,0 +1,242 @@
+{
+  "_resourceType": "actor",
+  "id": "1048a844-81b1-4f91-a39c-2086e409f64f",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5767c9dc-d0c3-4909-9b56-7c7290dccf2d",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_65",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "1794a3ad-94d8-47d2-b22e-3862bffc901d",
+              "x": {
+                "type": "number",
+                "value": 6
+              },
+              "y": {
+                "type": "number",
+                "value": 10
+              },
+              "direction": "right",
+              "fadeSpeed": "2"
+            },
+            "id": "f9d8c640-30e4-4d76-b399-dd3d426d75f2"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "18"
+                },
+                "valueB": {
+                  "type": "true"
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "You have a \nscrewdriver! Open \nthe manhole?"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30,
+                    "__collapse": true
+                  },
+                  "id": "95df7951-4294-4413-9f98-fe85a78d2bda"
+                },
+                {
+                  "command": "EVENT_CHOICE",
+                  "args": {
+                    "variable": "L0",
+                    "trueText": "Yes",
+                    "falseText": "No",
+                    "__collapse": true
+                  },
+                  "id": "078e5db6-cadb-4bc2-8b53-a8160e817306"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L0"
+                      },
+                      "valueB": {
+                        "type": "true"
+                      }
+                    },
+                    "__collapseElse": true,
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_FADE_OUT",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "fecf2f02-ecc9-44db-ae30-9262dce14888"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_SET_SPRITE",
+                        "args": {
+                          "actorId": "$self$",
+                          "spriteSheetId": "44f37c9e-6c37-4b6a-aa09-2dc8c457c755"
+                        },
+                        "id": "29a27fc4-4309-41e7-8a84-90d2ad859dad"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "L0",
+                          "value": {
+                            "type": "true"
+                          }
+                        },
+                        "id": "20013826-4ce9-4ad1-bca7-64705a74e293"
+                      },
+                      {
+                        "command": "EVENT_FADE_IN",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "c9a40d69-9df6-4a3f-85eb-637280a8a3bc"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "a0cfb896-4a7a-465a-a93d-1029084ad806"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "The manhole is \nshut tightly.\nThere's no way \nyou'll be able to",
+                      "move this with \njust your bare \nhands."
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "d755e705-0a5c-4149-818f-827ee2f57836"
+                }
+              ]
+            },
+            "id": "4a861049-455b-4e55-8bf7-5873e85b4dfe"
+          }
+        ]
+      },
+      "id": "58eec63c-6125-48cd-af99-9b15df103ceb"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "$self$",
+              "spriteSheetId": "44f37c9e-6c37-4b6a-aa09-2dc8c457c755"
+            },
+            "id": "09f3ca0f-236d-45b9-ae2c-e0903bf5bf56"
+          }
+        ],
+        "false": []
+      },
+      "id": "5dc8d7e2-2b81-45cb-99d1-c086cdaee346"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 10,
+  "_index": 0
+}

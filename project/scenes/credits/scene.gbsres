@@ -1,0 +1,100 @@
+{
+  "_resourceType": "scene",
+  "id": "6e0cbfaf-e649-49a7-bd78-aa9fd33864ad",
+  "_index": 21,
+  "name": "Credits",
+  "backgroundId": "4cb5923b-bdb0-433a-b641-4022c9faac9f",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "LOGO",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 3,
+  "symbol": "scene_22",
+  "x": 1264,
+  "y": 56,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_STOP",
+      "args": {},
+      "id": "f9bf0768-8e67-4f97-91ec-cbad4106490a"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "2515ff13-a1e8-471b-b76f-5204ae4c7a62"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "ebef325f-ec62-42c9-9eb2-257c9a903123",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "0e9550ee-df8e-4629-a4f2-e5d826f8a5f0"
+          }
+        ]
+      },
+      "id": "2744ed47-f782-432c-9a0b-5ddd195bb15e"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 2
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
+      },
+      "id": "a861bf12-35ce-410e-a00d-551b3098578f"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "ebef325f-ec62-42c9-9eb2-257c9a903123",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": false
+      },
+      "id": "058e4988-3620-4652-933b-e5aa52e0998b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

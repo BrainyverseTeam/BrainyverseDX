@@ -1,0 +1,461 @@
+{
+  "_resourceType": "script",
+  "id": "02899d15-faef-4ca9-88cb-9446ed1bae16",
+  "name": "Mayor",
+  "description": "",
+  "variables": {},
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "Actor A"
+    },
+    "1": {
+      "id": "1",
+      "name": "Actor B"
+    },
+    "2": {
+      "id": "2",
+      "name": "Actor C"
+    }
+  },
+  "symbol": "script_8",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "25"
+          },
+          "valueB": {
+            "type": "false"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": "2"
+            },
+            "id": "bb5bfbfc-b112-498c-b82b-59b98cab4241"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "0"
+            },
+            "id": "83c8d1da-3570-435c-942c-6c6f97f4e933"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2"
+            },
+            "id": "a9bf9fce-bbf6-492a-81a8-98027794e79a"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Oh...I've never seen\nyou two before. Do\nyou live in my city?"
+              ],
+              "__section": "text",
+              "avatarId": "85bb8450-3794-4e77-a0c4-c3aa5040cc88",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "a143581e-786f-4e98-8ce6-c7c2ede8a9c4"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I don't, but Skiddy\ndoes. I live just\noutside of the city."
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "edcc83fe-d22d-4f86-8fd4-86d1cde67c45"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Brainy and I here\nfear that the people\nwho live in this city\nmay not be safe in\nsome time. It's",
+                "something that\nhappened to Brainy's\nhometown and may\nhappen to this one\nif we don't prepare."
+              ],
+              "__section": "text",
+              "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "25e1d864-f624-4822-a66c-f7037b5f8caa"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Oh? And what is that?"
+              ],
+              "__section": "text",
+              "avatarId": "85bb8450-3794-4e77-a0c4-c3aa5040cc88",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "3e7244f0-0e06-4ec8-b225-aad9b87adbf4"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "...MiniSynth. It's very\nhard to explain. It's...\nthis entity. He's\nbasically a god and\nacts on his own whims.",
+                "He's extremely\npsychotic. One wrong\nmove and he could kill\nyou in an instant.\nAnd we can never",
+                "know when he'd\nstrike. It's\nimportant that we be\nconstantly prepared\nfor any possible",
+                "attack."
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "31c5f4df-a0b2-4380-8bbc-e7daffce9465"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Well...isn't that an\ninteresting story. \nAll you said sounds\ndarn right impossible!"
+              ],
+              "__section": "text",
+              "avatarId": "85bb8450-3794-4e77-a0c4-c3aa5040cc88",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "577e07be-2d23-4d44-9d9b-f0afa604f1a6"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I kind of expected\nthis to happen. It\ndoes sound...\nimpossible."
+              ],
+              "__section": "text",
+              "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "206e064e-8218-4bb8-8242-22512146ae5e"
+          },
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": "2"
+            },
+            "id": "92daad4b-6955-44a2-b6ba-718d795d64b2"
+          },
+          {
+            "command": "EVENT_ACTOR_ACTIVATE",
+            "args": {
+              "actorId": "1"
+            },
+            "id": "31ffb42c-3508-445e-88c2-8719a67d889e"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2"
+            },
+            "id": "ef6dd3ce-cb34-4030-a450-f573377d7715"
+          },
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "fbb5b919-e837-4bbe-bf73-006d62601076"
+            },
+            "id": "9b514949-fe7b-425c-8ea4-57d0f73090ff"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Well, if it isn't\nBrainy? I thought we\npromised! Well, \nwhatever. I just came\nup with the perfect",
+                "game! But, I don't\nthink I'll play it now...\nAfter all, you did just\nbetray me..."
+              ],
+              "__section": "text",
+              "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "4566ca7f-4ba2-4ab6-ab0b-e3bcb241e013"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "2",
+              "spriteSheetId": "d54fccf9-896b-4c08-bc9f-179dbb153923"
+            },
+            "id": "328d4c0f-e09f-4bad-8ae5-38cb484cbdde"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "...Hello...MiniSynth..."
+              ],
+              "__section": "text",
+              "avatarId": "85bb8450-3794-4e77-a0c4-c3aa5040cc88",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "4f5dc3aa-6373-43fe-9624-89198fed8e14"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Ah, hello, Mayor!\nThanks for telling me\nabout these two!"
+              ],
+              "__section": "text",
+              "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "1a68da42-7121-40e3-a932-e72f234f2af8"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Wait, you work for\nMiniSynth? Why am I\nnot surprised...the\ncity is a hellscape."
+              ],
+              "__section": "text",
+              "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "e365b8cf-4052-4ac5-92df-40b1568b18a9"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Well...Brainy...now I\nthink its time you join\nme in my realm. You\ntoo, Skiddy! Let's go!"
+              ],
+              "__section": "text",
+              "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "473f1962-eb38-4044-9045-0d3fd9469b61"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "25",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "5ee8d042-59cc-4827-bc46-9f6e0ea4765f"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "21782eca-2478-4046-b1d9-b42b4ed530bf",
+              "x": {
+                "type": "number",
+                "value": 18
+              },
+              "y": {
+                "type": "number",
+                "value": 34
+              },
+              "direction": "up",
+              "fadeSpeed": "2"
+            },
+            "id": "06bcf85d-79b8-47ad-af26-3323a641d126"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I'm...so sorry...I\npromise I'll try and\nfix this city up...I\npromise...power went\nto my head..."
+              ],
+              "__section": "text",
+              "avatarId": "85bb8450-3794-4e77-a0c4-c3aa5040cc88",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "32f1c476-e0f0-4b96-8d5a-33a3bde414de"
+          }
+        ]
+      },
+      "id": "c72c2d44-edf0-4565-bb5a-2461d7c00f15"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "c73786b4-4e3d-4b33-a994-3f695cca7108",
+  "name": "construction-zone",
+  "symbol": "bg_construction_zone",
+  "tileColors": "00b40+",
+  "filename": "construction-zone.png",
+  "width": 80,
+  "height": 36,
+  "imageWidth": 640,
+  "imageHeight": 288,
+  "autoColor": true
+}

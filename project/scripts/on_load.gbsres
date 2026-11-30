@@ -1,0 +1,36 @@
+{
+  "_resourceType": "script",
+  "id": "c8cda2bf-97eb-4d07-9621-7ff12abc6b50",
+  "name": "On Load",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_10",
+  "script": [
+    {
+      "command": "EVENT_IF_CURRENT_SCENE_IS",
+      "args": {
+        "sceneId": "c1396400-2de4-467e-93f4-30236894de89",
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MUSIC_STOP",
+            "args": {},
+            "id": "1b789ad4-e2c1-4187-9f57-604a5f02a1c9"
+          },
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2"
+            },
+            "id": "0767311c-2ebb-474d-a7a0-4cd15dd99560"
+          }
+        ],
+        "false": []
+      },
+      "id": "850aedc0-8620-4bbe-980a-e5d046744502"
+    }
+  ]
+}

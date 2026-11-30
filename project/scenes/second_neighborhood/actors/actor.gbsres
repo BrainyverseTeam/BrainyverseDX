@@ -1,0 +1,57 @@
+{
+  "_resourceType": "actor",
+  "id": "2333b229-7b01-43d5-9012-d9ff748f3f15",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "994853da-2d7f-49ce-b580-1edf20306e78",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_68",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Oh my god...finally. \nIt's been weeks. The\nnormal pathway that \nled to this part of \nthe city got blocked",
+          "by some rocks left \nover by construction,\nleaving us \nstranded here, and\nas our workers are",
+          "less than worthless...\nwe've been here for...\nweeks..."
+        ],
+        "__section": "text",
+        "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "717d671d-cf1b-49d2-980b-ae58f5e78da8"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 12,
+  "_index": 0
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "583ea07b-d554-4261-b552-136675c44469",
+  "name": "cone",
+  "symbol": "sprite_cone",
+  "states": [
+    {
+      "id": "439e051d-6ba7-43f2-a2c8-c3534b9113d3",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "a9e41052-b146-46b2-9b35-1cc610e23163",
+          "frames": [
+            {
+              "id": "f00b6dd5-6d04-473b-886a-ae5e50096ae9",
+              "tiles": [
+                {
+                  "id": "bbcaa81d-69fa-4158-937b-9bdb24503237",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "2c2b58ea-13ea-4a38-8d10-cc50163b2291",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fd1e9d0c-8baa-4656-aff1-f2b07edfb211",
+          "frames": [
+            {
+              "id": "2e837251-ce56-4168-b307-dbff8263337c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de92b6b1-783e-4325-8c8e-80cc9665e6ea",
+          "frames": [
+            {
+              "id": "a6888914-ed76-439f-97a8-cee44b318f68",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f16cfbd9-bb33-4d10-9f4f-60d7b40f1d99",
+          "frames": [
+            {
+              "id": "b4f87d4c-1e9d-443e-bd49-5a5d38cc6f1f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d855153-fedb-4761-af0b-55c8693e0495",
+          "frames": [
+            {
+              "id": "1727a071-4f7b-489c-8486-0bdb4eb0cc46",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "736eb9ff-4d83-40b2-a1a3-cdbda2172815",
+          "frames": [
+            {
+              "id": "456b9b5f-d005-4f6f-b2d9-a672d3dc0014",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a25a151-a6bc-4ed8-8d0c-5bbc7afc3636",
+          "frames": [
+            {
+              "id": "22e57279-da41-498b-9a53-9b994efe6340",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "63c47274-dc73-4df3-9d48-dd91834c7f75",
+          "frames": [
+            {
+              "id": "fe973b62-8d06-4530-8538-0723e6736dd9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "cone.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "9bf9b2a6f73e6cc2fd1396da6e60d933c1d1d712"
+}

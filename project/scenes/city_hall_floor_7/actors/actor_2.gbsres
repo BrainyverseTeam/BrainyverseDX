@@ -1,0 +1,67 @@
+{
+  "_resourceType": "actor",
+  "id": "9675824b-489b-4423-a73d-3456d87fc900",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "4b097acd-6f87-4f7d-86f2-87531752d590",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_124",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Yo yo yo! This may be\nthe last of the\nsunglasses guys you\nsee in this city, but\nkeep a look out! We",
+          "will provide you with\na source of income,\nstarting with me!"
+        ],
+        "__section": "text",
+        "avatarId": "fc0f1ab3-895b-4b92-9d8e-e563b025bc39",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "59c4f8d1-e02f-47cf-939c-a37b31d6e491"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "bb0a93c3-bcb9-4a03-b3f4-e7f0473952c2",
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 2
+        }
+      },
+      "id": "6d7861dd-9190-4bfa-8ffa-ec96bbedaabe"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 3,
+  "_index": 1
+}

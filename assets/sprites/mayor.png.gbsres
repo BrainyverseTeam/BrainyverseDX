@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "39bf5dc5-5cdf-4794-9e31-a724278be4f8",
+  "name": "mayor",
+  "symbol": "sprite_mayor",
+  "states": [
+    {
+      "id": "41f4c9a4-de0f-45dd-b42b-ad20a273368d",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "770a16a8-fc70-44ed-9c5c-9c1e6379c022",
+          "frames": [
+            {
+              "id": "659b2381-74c1-4116-93b3-7879bc52f828",
+              "tiles": [
+                {
+                  "id": "76c1412b-70e5-4df8-8652-040525fd724a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "bdd99715-f83e-4f71-8b13-e58d0fd7229c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6974078b-fc46-4b10-bdac-1ce70dc54528",
+          "frames": [
+            {
+              "id": "435c064a-a36a-4e7a-b350-cd15f3e24dbd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32ff5744-e975-402b-91ce-18d8b886fb53",
+          "frames": [
+            {
+              "id": "ff30b60a-c8f2-49bf-b634-eda6ad8db68a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b231b96c-242c-4079-b9e6-9ba32adf2b0a",
+          "frames": [
+            {
+              "id": "2f072b25-4d48-425f-9bea-8830bdcadcbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45c3ba0c-96dd-440c-8101-a2022d56c1c1",
+          "frames": [
+            {
+              "id": "81fd57b4-5896-4f53-9d05-6ffa97324eda",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb8768ce-4aa6-4637-93a1-345ac6b9ff11",
+          "frames": [
+            {
+              "id": "4d0c6133-515a-4991-8c65-00f64c8bcb8c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb71eb2a-b461-47ec-96d0-ed80545423f9",
+          "frames": [
+            {
+              "id": "1a721221-8ab1-42b4-9f90-07cbf47bfac6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3d819402-6463-45b1-ba94-71c5338c4ddf",
+          "frames": [
+            {
+              "id": "6e919aa0-f10d-49d5-ac68-6c7dea2e8c40",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mayor.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "02b4b45e567c092c177326d1eb815348001f5e62"
+}

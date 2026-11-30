@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "123966b6-c691-4fa2-ba3d-274b6d338e52",
+  "_index": 25,
+  "name": "Manhole",
+  "backgroundId": "e061a07b-c06d-4292-a72e-1572e3fa2688",
+  "tilesetId": "",
+  "width": 20,
+  "height": 20,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "b42d1859-24f6-44ba-b43a-206ca6c358d2",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f2a+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f2a+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_26",
+  "x": 1128,
+  "y": 1728,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "ee7cb6db-a3ca-4a5c-822e-983db5cd39b7"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cc2bb638-05af-4293-b29e-e378cc32abd8"
+      },
+      "id": "091354c7-db07-4560-8075-7c6e9b95a363"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

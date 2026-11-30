@@ -1,0 +1,105 @@
+{
+  "_resourceType": "actor",
+  "id": "8ae5e42b-69ba-4f90-abe0-a5b3e494c167",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d6298606-77b6-4511-8c80-b50e699de613",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_82",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "19"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Oh, those rocks are\nfinally cleared...When \nI went to thank the\nconstruction worker\nwho did it, he just",
+                "swore at me."
+              ],
+              "__section": "text",
+              "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "top",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "2a966721-2a94-4a02-aef0-e95a8584ae4d"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "These rocks have\nbeen here for weeks!\nI heard the houses \nare cheaper in that\narea..."
+              ],
+              "__section": "text",
+              "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "top",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "95aed3b7-bd08-48e2-adb7-0228d5813173"
+          }
+        ]
+      },
+      "id": "21a53885-c1fe-4328-ae8c-d9e56574e106"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 19,
+  "y": 30,
+  "_index": 7
+}

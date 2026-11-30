@@ -1,0 +1,160 @@
+{
+  "_resourceType": "sprite",
+  "id": "9f93219f-9f9e-4db4-b2e5-d7fd7461d494",
+  "name": "coffee-maniac",
+  "symbol": "sprite_coffee_maniac",
+  "states": [
+    {
+      "id": "2e5e5e1a-a317-4124-956e-08b74e67e6b2",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "4335e80e-cef0-4d98-97c8-f24cbc8baaf4",
+          "frames": [
+            {
+              "id": "71015481-c48f-4ed6-a76e-106c2e1cabdf",
+              "tiles": [
+                {
+                  "id": "b41fa5e1-2de3-4c1c-bf27-851a91567c79",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "2f9458d8-27b7-437e-9711-529bce0cbaba",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "f3d4fb54-8d93-400b-a393-44e1f97b2da9",
+              "tiles": [
+                {
+                  "id": "6b06947d-a50b-4de1-89ba-fb2b48f35311",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "91ab9bc3-4ae8-4ce3-8c2f-1d6e58f6b8c7",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "9a70019e-6da5-4002-a930-9d112c032fb1",
+          "frames": [
+            {
+              "id": "600676f5-d873-4881-84d3-3d2b1c3a555d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "466b7d1e-634c-41a2-ab27-985b11ea2a11",
+          "frames": [
+            {
+              "id": "3d41884e-453b-4960-88b1-13b4cbe9eb38",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd80db82-edc4-4692-b7aa-5f438cd9113c",
+          "frames": [
+            {
+              "id": "b8122c5e-f824-45eb-8d3c-c3d1fcb1d87c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "251227df-26dd-441c-a2b5-33d727696cc9",
+          "frames": [
+            {
+              "id": "19ff8051-1c18-4278-aaeb-b76a0a2c646d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edc546c8-c269-4ac5-ae8c-d9ad3cb702bc",
+          "frames": [
+            {
+              "id": "564bb35a-000b-4f4d-8692-5dbfac733542",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0967106b-a100-474e-b42b-330e03504eba",
+          "frames": [
+            {
+              "id": "0f4b7d6f-5bdc-403e-af14-c5da1d396e3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af787acc-e050-44d4-b0cb-368216bed52b",
+          "frames": [
+            {
+              "id": "3619e997-62cd-4feb-9053-8532f192ce20",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "coffee-maniac.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "51f7fac3d2ce7c2a54c32e0188771c0e33ed6c5d"
+}

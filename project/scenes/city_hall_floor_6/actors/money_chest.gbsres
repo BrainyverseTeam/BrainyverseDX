@@ -1,0 +1,39 @@
+{
+  "_resourceType": "actor",
+  "id": "81a268d9-0e20-4cf4-a81c-b88666d8038a",
+  "name": "Money Chest",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "7c873cfe-8899-4630-ab63-fa5ed326d492",
+  "prefabId": "7d725b82-b766-4817-a07d-24626553c18c",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {
+    "a64ba5f6-8ce4-41b3-baad-fb451fb4ff49": {
+      "id": "a64ba5f6-8ce4-41b3-baad-fb451fb4ff49",
+      "args": {
+        "$variable[V0]$": {
+          "type": "number",
+          "value": 50
+        }
+      }
+    }
+  },
+  "symbol": "actor_121",
+  "script": [],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 9,
+  "_index": 1
+}

@@ -1,0 +1,31 @@
+{
+  "_resourceType": "scene",
+  "id": "c1396400-2de4-467e-93f4-30236894de89",
+  "_index": 39,
+  "name": "Menu",
+  "backgroundId": "7308c2af-7e02-4569-909b-a9e438359671",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_40",
+  "x": 1608,
+  "y": 72,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "9edc3e81-b3d8-4e9c-84cb-63d86c465527"
+      },
+      "id": "42aba0c3-bea6-48cb-b912-6049f38eff6f"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

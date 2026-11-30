@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "6c6f6efc-76b3-400a-b361-d577ebb24674",
+  "_index": 42,
+  "name": "City Hall Floor 8",
+  "backgroundId": "408fce64-bda7-4a91-bce5-c31aba8b6598",
+  "tilesetId": "",
+  "width": 20,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "445a158b-2b58-4cb3-9b21-4297af6912e1",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f7a+0010+0f4+0010+0f4+006+0f4+006+0f4+006+0f!002+0f!006+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0fa+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f10+004+0f2+002+0f6+0010+0f4+0010+0f4+0010+0f4+0010+0f2a+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_43",
+  "x": 2720,
+  "y": 448,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "1d5802d5-b4c9-4277-b5fa-1b1fdaa8528f"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f4924fda-c9f3-4a7c-aef5-d7998317151b"
+      },
+      "id": "9b6d6fab-d554-4a24-add3-d44180f975c5"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

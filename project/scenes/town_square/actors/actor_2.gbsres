@@ -1,0 +1,55 @@
+{
+  "_resourceType": "actor",
+  "id": "bf2c2467-8338-46b1-ae12-0978915a0cec",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d6298606-77b6-4511-8c80-b50e699de613",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_33",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This tree's been here\na long time."
+        ],
+        "__section": "text",
+        "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "f4089d33-82a9-452a-806a-31cdf37ac4a7"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 25,
+  "y": 15,
+  "_index": 1
+}

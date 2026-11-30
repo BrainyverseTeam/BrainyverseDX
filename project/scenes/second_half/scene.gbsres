@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "1794a3ad-94d8-47d2-b22e-3862bffc901d",
+  "_index": 26,
+  "name": "Second half!",
+  "backgroundId": "e9de3873-0df1-4512-8528-259ad4f1909c",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0fa2+0012+0f2+0012+0f2+0012+0f2+0012+0f78+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_27",
+  "x": 1128,
+  "y": 2024,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "d0aeaf5a-cf7d-4d47-aa81-85ac9e102cfc"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "5a8679d1-ad4b-47cd-aefd-b99ee05919fe"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

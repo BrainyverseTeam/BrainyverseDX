@@ -1,0 +1,56 @@
+{
+  "_resourceType": "actor",
+  "id": "8f307d88-a3a6-43e0-a640-b3936cc61fda",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "91305741-541b-4374-b842-30ef61bfaebd",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_112",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I'm tired of this city...\nI wanna move out, but\nI don't have the\nmoney to do so. This\ncity is a hellhole, to",
+          "say the least."
+        ],
+        "__section": "text",
+        "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "54113367-e994-4e59-96f5-e2589bfad20c"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 16,
+  "y": 11,
+  "_index": 1
+}

@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "25e68910-db87-4aad-a39d-dcb8e0606a8e",
+  "_index": 13,
+  "name": "Houses",
+  "backgroundId": "6e959449-d208-4c13-90f2-995e4df42fca",
+  "tilesetId": "",
+  "width": 80,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f144+0048+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+0048+0f8+0048+0f8+0048+0f8+0048+0f4+00140+0f4+0048+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+00a+0f6+004+0f6+004+0f6+004+0f6+004+0f6+004+0f6+006+0f8+0048+0f8+0048+0f8+0048+0f8+0048+0f144+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_14",
+  "x": 328,
+  "y": 872,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "bdb5f360-5d4c-40e6-bef3-15fe313fb963"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "7dec9f82-3f00-43f2-901c-95b49844dd4f"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "3d176c5a-0440-4bf4-bf75-196b2c98e29d"
+}

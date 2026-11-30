@@ -1,0 +1,171 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "seen city sign",
+      "symbol": "var_seen_city_sign"
+    },
+    {
+      "id": "1",
+      "name": "Money",
+      "symbol": "var_money"
+    },
+    {
+      "id": "4",
+      "name": "talked to skiddy",
+      "symbol": "var_talked_to_skiddy"
+    },
+    {
+      "id": "5",
+      "name": "save",
+      "symbol": "var_save"
+    },
+    {
+      "id": "6",
+      "name": "Slot",
+      "symbol": "var_slot"
+    },
+    {
+      "id": "7",
+      "name": "Talked to MiniSynth",
+      "symbol": "var_talked_to_minisynth"
+    },
+    {
+      "id": "8",
+      "name": "skiddy 2",
+      "symbol": "var_skiddy_2"
+    },
+    {
+      "id": "9",
+      "name": "sunglasses",
+      "symbol": "var_sunglasses"
+    },
+    {
+      "id": "10",
+      "name": "main menu",
+      "symbol": "var_main_menu"
+    },
+    {
+      "id": "11",
+      "name": "sign message",
+      "symbol": "var_sign_message"
+    },
+    {
+      "id": "12",
+      "name": "Hammer1",
+      "symbol": "var_hammer1"
+    },
+    {
+      "id": "13",
+      "name": "has hammer",
+      "symbol": "var_has_hammer_0"
+    },
+    {
+      "id": "14",
+      "name": "hammer3",
+      "symbol": "var_hammer3"
+    },
+    {
+      "id": "15",
+      "name": "bribe",
+      "symbol": "var_bribe"
+    },
+    {
+      "id": "16",
+      "name": "screwdriver",
+      "symbol": "var_screwdriver"
+    },
+    {
+      "id": "17",
+      "name": "have screwdriver",
+      "symbol": "var_have_screwdriver"
+    },
+    {
+      "id": "18",
+      "name": "did screwdriver",
+      "symbol": "var_did_screwdriver"
+    },
+    {
+      "id": "19",
+      "name": "rocks cleared",
+      "symbol": "var_rocks_cleared"
+    },
+    {
+      "id": "20",
+      "name": "Random Crap",
+      "symbol": "var_random_crap"
+    },
+    {
+      "id": "21",
+      "name": "Receptionist",
+      "symbol": "var_receptionist"
+    },
+    {
+      "id": "22",
+      "name": "City Hall Floor",
+      "symbol": "var_city_hall_floor"
+    },
+    {
+      "id": "23",
+      "name": "Running",
+      "symbol": "var_running"
+    },
+    {
+      "id": "24",
+      "name": "Coffee",
+      "symbol": "var_coffee"
+    },
+    {
+      "id": "25",
+      "name": "talked to mayor",
+      "symbol": "var_talked_to_mayor"
+    },
+    {
+      "id": "89b746d0-d857-4ef0-9e73-3ab3082bf034__L0",
+      "name": "talked to city sign",
+      "symbol": "var_talked_to_city_sign"
+    },
+    {
+      "id": "cdc9036e-ff73-458c-9d2c-50e2ddf1c5fc__L0",
+      "name": "Local 0",
+      "symbol": "var_local_0"
+    },
+    {
+      "id": "7662d4fa-baab-4836-8fdc-867f5dce6efb__L0",
+      "name": "has hammer",
+      "symbol": "var_has_hammer"
+    },
+    {
+      "id": "ebef325f-ec62-42c9-9eb2-257c9a903123__L0",
+      "name": "Local 0",
+      "symbol": "var_local_3"
+    },
+    {
+      "id": "627e4a0b-f3e0-467a-aeba-5f15ddf3eba7__L0",
+      "name": "Local 0",
+      "symbol": "var_local_2"
+    },
+    {
+      "id": "1048a844-81b1-4f91-a39c-2086e409f64f__L0",
+      "name": "manhole open",
+      "symbol": "var_manhole_open"
+    },
+    {
+      "id": "7d725b82-b766-4817-a07d-24626553c18c__L0",
+      "name": "chest open",
+      "symbol": "var_chest_open"
+    },
+    {
+      "id": "06efca8c-e7c1-43f6-b5d0-7be3ea51981a__L0",
+      "name": "chest open",
+      "symbol": "var_chest_open_0"
+    },
+    {
+      "id": "85a26c06-9ebf-4619-afb5-0f62bb65d156__L0",
+      "name": "talking to important npc",
+      "symbol": "var_talking_to_important_np"
+    }
+  ],
+  "constants": []
+}

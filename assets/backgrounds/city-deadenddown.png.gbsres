@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "705d00e1-c2d3-43d7-afcd-0fb81814cb57",
+  "name": "city-deadenddown",
+  "symbol": "bg_city_deadenddown",
+  "tileColors": "",
+  "filename": "city-deadenddown.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

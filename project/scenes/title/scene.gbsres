@@ -1,0 +1,460 @@
+{
+  "_resourceType": "scene",
+  "id": "ebef325f-ec62-42c9-9eb2-257c9a903123",
+  "_index": 2,
+  "name": "Title",
+  "backgroundId": "6ed837e7-281e-4e8b-a39c-f9baa5a170e7",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_3",
+  "x": 872,
+  "y": 40,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "7611aed9-f712-45f5-be0f-fd8c588d7ed4"
+    },
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "start",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press",
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "L0",
+              "items": 2,
+              "option1": "New Game",
+              "option2": "Continue",
+              "option3": "",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue"
+            },
+            "id": "2544309d-9e0e-416c-941c-d56db140ce5a"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "6",
+                    "value": {
+                      "type": "number",
+                      "value": 1
+                    }
+                  },
+                  "id": "c1acd647-a561-4cf5-be82-62f38b0ff2de"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "5756a92b-7e40-4f52-8d9b-f778d5eab9c1",
+                    "x": {
+                      "type": "number",
+                      "value": 2
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 7
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2",
+                    "__collapse": true
+                  },
+                  "id": "c86921ef-4b0d-45c4-abcf-d15c55d0fbcd"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L0"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_MENU",
+                        "args": {
+                          "variable": "6",
+                          "items": 3,
+                          "option1": "Slot 1",
+                          "option2": "Slot 2",
+                          "option3": "Slot 3",
+                          "option4": "",
+                          "option5": "",
+                          "option6": "",
+                          "option7": "",
+                          "option8": "",
+                          "cancelOnB": true,
+                          "layout": "dialogue",
+                          "cancelOnLastOption": false,
+                          "__collapse": false
+                        },
+                        "id": "e459f45b-42fc-4527-84ed-645d837734ef"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "eq",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "6"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 1
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF_SAVED_DATA",
+                              "args": {
+                                "saveSlot": 0,
+                                "__collapseElse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_LOAD_DATA",
+                                    "args": {
+                                      "saveSlot": 0
+                                    },
+                                    "id": "d14f27f4-6966-471c-a2af-f6a35f05cfef"
+                                  }
+                                ],
+                                "false": []
+                              },
+                              "id": "1b74e675-d9f5-4245-9a89-a8668eec36e7"
+                            },
+                            {
+                              "command": "EVENT_TEXT_DRAW",
+                              "args": {
+                                "text": "Brainyverse \nStudios © 2001",
+                                "x": 0,
+                                "y": 16,
+                                "location": "background"
+                              },
+                              "id": "18860042-d31b-44af-b34a-be3d9e0dba6d"
+                            },
+                            {
+                              "command": "EVENT_TEXT",
+                              "args": {
+                                "text": [
+                                  "No save data found\non Slot 1!"
+                                ],
+                                "__section": "text",
+                                "avatarId": "",
+                                "minHeight": 4,
+                                "maxHeight": 7,
+                                "textX": 1,
+                                "textY": 1,
+                                "textHeight": 5,
+                                "position": "bottom",
+                                "clearPrevious": true,
+                                "showFrame": "true",
+                                "speedIn": -1,
+                                "speedOut": -1,
+                                "closeWhen": "key",
+                                "closeButton": "a",
+                                "closeDelayTime": 0.5,
+                                "closeDelayFrames": 30
+                              },
+                              "id": "8a0b2346-1fa9-4297-9d55-46bc9cfdb340"
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "1c6d0c14-7cb3-4825-9cd7-53eab0dffa6b"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7e6a5188-712c-4658-809b-b6898c2a75c6"
+                }
+              ]
+            },
+            "id": "1ad8b5c9-db0e-4210-8cfc-2e066c58d37f"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "6"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF_SAVED_DATA",
+                  "args": {
+                    "saveSlot": 1,
+                    "__collapseElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LOAD_DATA",
+                        "args": {
+                          "saveSlot": 1
+                        },
+                        "id": "28d469cc-4762-4f47-a61f-5d2faae36c9b"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7ac52123-ce75-4c07-a1c5-4d51b4e27f32"
+                },
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Brainyverse \nStudios © 2001",
+                    "x": 0,
+                    "y": 16,
+                    "location": "background"
+                  },
+                  "id": "c7e55ca4-6e1c-4184-ac90-fcf5abcd543a"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "No save data found\non Slot 2!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "d6952cc7-de16-44c7-8b54-ae3a82c68439"
+                }
+              ],
+              "false": []
+            },
+            "id": "6a313a6a-9357-4399-b52e-d87dbdabf901"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "6"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_IF_SAVED_DATA",
+                  "args": {
+                    "saveSlot": 2,
+                    "__collapseElse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_LOAD_DATA",
+                        "args": {
+                          "saveSlot": 2
+                        },
+                        "id": "377a91fb-4760-4a32-ae21-e1c1581924e3"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "7e7ba719-5f65-455b-a25d-7a7a1ed04463"
+                },
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "Brainyverse \nStudios © 2001",
+                    "x": 0,
+                    "y": 16,
+                    "location": "background"
+                  },
+                  "id": "1579326a-8cea-4bfd-976c-a02b4405b326"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "No save data found\non Slot 3!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "852174e6-7891-43e3-a769-47ff4eccedab"
+                }
+              ],
+              "false": []
+            },
+            "id": "d070a8af-894b-481b-bcb3-57549823862a"
+          },
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "Brainyverse \nStudios © 2001",
+              "x": 0,
+              "y": 16,
+              "location": "background"
+            },
+            "id": "00f5cba8-7e87-4f04-94b7-1a1967030207"
+          }
+        ]
+      },
+      "id": "4e78da89-d289-4bd3-94e7-be8f910e16a1"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "ecacb3eb-950b-434c-8b48-b8dc7acb343f"
+      },
+      "id": "9364f3bc-75f1-4355-a010-d1cd640258c4"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "Brainyverse \nStudios © 2001",
+        "x": 0,
+        "y": 16,
+        "location": "background"
+      },
+      "id": "26737244-6e05-4818-a91d-8202b8c20d3f"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "4354cf73-a420-4895-b687-b2a07e0c0b42"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "L0",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "780d05a4-00c4-4bf7-83c4-7e8d602b45cb"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "3d176c5a-0440-4bf4-bf75-196b2c98e29d",
+  "labelColor": "red"
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "ea07e4b4-81b2-498e-94bf-f4c42505dc72",
+  "name": "strange-house",
+  "symbol": "bg_strange_house",
+  "tileColors": "",
+  "filename": "strange-house.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

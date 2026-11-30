@@ -1,0 +1,42 @@
+{
+  "_resourceType": "trigger",
+  "id": "c1605627-0eb6-44eb-9f43-f7237973981d",
+  "name": "",
+  "prefabId": "",
+  "x": 22,
+  "y": 11,
+  "symbol": "trigger_64",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Knock knock!",
+          "Doesn't seem like\nanyone's home..."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "c3ebd2d9-fb32-40a9-9d27-7784d03dca38"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 5
+}

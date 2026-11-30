@@ -1,0 +1,319 @@
+{
+  "_resourceType": "actor",
+  "id": "fd02b038-0f0b-4bcb-a7b3-9f43a2f970e2",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5c599610-431f-4ce0-b879-ca4ec4e99416",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_78",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "19"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What do you want?!\nI'm too busy doing\nliterally anything\nelse."
+              ],
+              "__section": "text",
+              "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "5b241b8d-dcb1-4d7c-90a3-601c560d78be"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Aw...my vacation is \nover...thanks to you..."
+              ],
+              "__section": "text",
+              "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "cedc9871-d73b-497f-9be6-655a60b817d2"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Could you move the \nrocks?"
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "2ebe9053-941b-4323-bf3d-d6c6f713cbb2"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Fine...but it'll cost \nyou. $15."
+              ],
+              "__section": "text",
+              "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "49200ead-1cd6-4e6e-8a47-a22e85c4920d"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "expression",
+                "value": "$01$>=15"
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CHOICE",
+                  "args": {
+                    "variable": "L0",
+                    "trueText": "Yes",
+                    "falseText": "No"
+                  },
+                  "id": "33e6c21b-6958-4006-985c-5f7d7f717ca7"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "L0"
+                      },
+                      "valueB": {
+                        "type": "true"
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Thank you very much.\nI'll get it dealt with."
+                          ],
+                          "__section": "text",
+                          "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "348a63ca-e2e6-4fef-8c60-236154b7b4f4"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "19",
+                          "value": {
+                            "type": "true"
+                          }
+                        },
+                        "id": "74165073-b086-4e07-a1fe-aa8606bcecf9"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "1",
+                          "value": {
+                            "type": "sub",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "1"
+                            },
+                            "valueB": {
+                              "type": "number",
+                              "value": 15
+                            }
+                          }
+                        },
+                        "id": "a669b0b7-ea87-4195-86e2-0c5078624a43"
+                      },
+                      {
+                        "command": "EVENT_FADE_OUT",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "f5417e95-67df-42de-bb30-0b1e824a7c93"
+                      },
+                      {
+                        "command": "EVENT_FADE_IN",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "e92a293b-16c4-4a29-b4ca-7b584b2372ca"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Well, then. Leave me \nalone!"
+                          ],
+                          "__section": "text",
+                          "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "7ce37102-06c4-41a6-b7d3-258498a98877"
+                      }
+                    ]
+                  },
+                  "id": "df43d074-6026-4f11-8260-d468828aa0b9"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Oh, you don't even\nhave $15? Poor. And \nI don't like talking to\npoor people, so leave\nme alone!"
+                    ],
+                    "__section": "text",
+                    "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "bc3fac22-e041-42cd-98f5-144a15fca88c"
+                }
+              ]
+            },
+            "id": "6edb35fe-9201-44b0-8ad9-75c7fa659ab9"
+          }
+        ]
+      },
+      "id": "698b1d47-f12e-491c-badc-2b9490a49acf"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 58,
+  "y": 12,
+  "_index": 10
+}

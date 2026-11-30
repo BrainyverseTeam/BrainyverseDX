@@ -1,0 +1,9 @@
+{
+  "_resourceType": "music",
+  "id": "9edc3e81-b3d8-4e9c-84cb-63d86c465527",
+  "name": "Stats",
+  "symbol": "song_stats",
+  "settings": {},
+  "filename": "Stats.uge",
+  "type": "uge"
+}

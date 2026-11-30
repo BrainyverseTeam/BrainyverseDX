@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "64243b65-58f1-49ff-9cbf-ddfb5cf888be",
+  "_index": 24,
+  "name": "Strange House",
+  "backgroundId": "ea07e4b4-81b2-498e-94bf-f4c42505dc72",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "002a+0f10+004+0f10+004+0f6+008+0f2+004+0f6+008+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f2+00c+0f2+004+0f6+004+0f6+004+0f6+004+0f6+008+0f2+004+0f2+00c+0f2+004+0f2+006+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_25",
+  "x": 1784,
+  "y": 1544,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cc2bb638-05af-4293-b29e-e378cc32abd8"
+      },
+      "id": "634e722f-053b-4a57-8ba9-43f3b18e2dc2"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "54d19743-f3c4-4e7c-9454-f860afe7b2da"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

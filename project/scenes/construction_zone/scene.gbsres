@@ -1,0 +1,49 @@
+{
+  "_resourceType": "scene",
+  "id": "89a2ffc5-33a8-45c1-b26f-f1b6c894bda6",
+  "_index": 19,
+  "name": "Construction Zone",
+  "backgroundId": "c90ef98d-2aa8-4d72-95db-17eb2c30c4b3",
+  "tilesetId": "",
+  "width": 80,
+  "height": 20,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f26+004+0f4c+004+0f28+004c+0f4+004c+0f4+006+0f2+006+0f2+0024+0f2+00c+0f2+008+0f4+006+0f2+006+0f2+0024+0f2+00c+0f2+008+0f4+001a+0f2+0030+0f4+001a+0f2+0030+0f2+00ca+0f2+004e+0f2+0024+0f2+004c+0f4+004c+0f4+002+0f2+008+0f2+00c+0f2+0014+0f2+0012+0f2+006+0f4+002+0f2+008+0f2+00c+0f2+0014+0f2+0012+0f2+006+0f4+004c+0f4+004c+0f28+004+0f4c+004+0f26+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_20",
+  "x": 1288,
+  "y": 1728,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d",
+        "__comment": false,
+        "__collapse": false
+      },
+      "id": "584601c5-da2b-4a1f-99c8-f07c5d65b5cf"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cc2bb638-05af-4293-b29e-e378cc32abd8"
+      },
+      "id": "846a1b09-2d56-49cd-b997-6e1f5551d2e6"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

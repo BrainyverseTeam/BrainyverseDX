@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "a4425131-4096-4391-8b27-ff429adccc20",
+  "name": "coffee-machine",
+  "symbol": "sprite_coffee_machine",
+  "states": [
+    {
+      "id": "fc1c07f2-c24e-4abb-a530-00f948562676",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "f2fdc176-ba76-4106-9415-6722d5c09dde",
+          "frames": [
+            {
+              "id": "9f4d95d0-e063-44f0-934e-e0b7d5661c2b",
+              "tiles": [
+                {
+                  "id": "0d470208-43af-4739-9083-d16509890e42",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "3713239c-299f-45de-8a54-8c730107a7f3",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a01c825e-226e-47a4-8387-dd73b88d0a27",
+          "frames": [
+            {
+              "id": "a2239bbd-0a0a-4f55-85ca-2a85f2716da5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c105ce71-d2ec-4f13-a1cf-8e31d1115674",
+          "frames": [
+            {
+              "id": "e6dc8fd4-f370-4240-9149-c26bf081f86b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c9515a3-c903-443a-b1db-0d2bf7e3a7ae",
+          "frames": [
+            {
+              "id": "54f3a6f5-6a29-4b97-8a1f-ceb64b56cc51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9818014d-ce51-400e-a5a3-f4f3f8619633",
+          "frames": [
+            {
+              "id": "523b3354-6233-4afd-a9f5-45fcb41afa86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7f9532b-489e-452e-ae8c-3e199ccb66c5",
+          "frames": [
+            {
+              "id": "427a38cb-a875-47e5-9d82-08c6019d25a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e04466fd-d184-4d40-967c-4f54dd487826",
+          "frames": [
+            {
+              "id": "9b72a06e-2414-46d5-9e4d-19a41cf8a607",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a481c02-0fed-4ccd-a7b2-3073a51a9eb1",
+          "frames": [
+            {
+              "id": "db917064-c771-4bab-96bc-0ea491b30b0f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "coffee-machine.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "259f40e748cdfc2d8fb74d975670861d4bcc48d8"
+}

@@ -1,0 +1,9 @@
+{
+  "_resourceType": "music",
+  "id": "30d26d8c-a423-445c-8b99-bf18544fc080",
+  "name": "Game Over",
+  "symbol": "song_game_over",
+  "settings": {},
+  "filename": "Game Over.uge",
+  "type": "uge"
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "fc390625-0f71-40ba-86d3-0c9e65139859",
+  "name": "worker-right",
+  "symbol": "sprite_worker_right",
+  "states": [
+    {
+      "id": "160a0438-c1dc-45eb-bf36-5bf7aecccca3",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "683c6fe1-1191-4989-b11d-7a13278e6731",
+          "frames": [
+            {
+              "id": "a4f9e927-086b-4966-a554-e7c60d0a3776",
+              "tiles": [
+                {
+                  "id": "8ec6fe57-e57d-42f6-954c-7471b765df2d",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "7f0cc1e5-37de-4749-b088-8a7b8091946a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1f70d82f-573d-490a-83b3-bfb1027cf208",
+          "frames": [
+            {
+              "id": "39b9017c-e815-47a1-b247-a8fda78c31c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b01efbc-3abe-4b3a-9fd0-90e66fa9e543",
+          "frames": [
+            {
+              "id": "180b14e6-a837-4566-ab1c-6b57864884af",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "473650aa-f654-4774-bdd5-a1d7c33ef119",
+          "frames": [
+            {
+              "id": "db6a7796-7b0d-4002-8585-ad75131e63da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "709e3398-35a0-44f8-82cf-b2700e0c465c",
+          "frames": [
+            {
+              "id": "3d15f4a3-f02a-4ef2-81a1-031088899dd7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0cf882a3-f924-4fc9-897f-d0fb78cc5cee",
+          "frames": [
+            {
+              "id": "d02f79e9-d33d-445c-a48c-e026aa04f4c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b648d53b-8701-4c51-806d-616b837c6a16",
+          "frames": [
+            {
+              "id": "c6544d32-5316-4c59-9587-c1c7725ef527",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cac2d03d-8f4b-4f13-b5f2-c1654dbf3740",
+          "frames": [
+            {
+              "id": "a95f27f3-7443-47c3-bff3-132bf7d945f7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "worker-right.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "bc5f7f4272f6e81a1b697e400b6739a0f07c3307"
+}

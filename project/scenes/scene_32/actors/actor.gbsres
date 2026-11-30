@@ -1,0 +1,56 @@
+{
+  "_resourceType": "actor",
+  "id": "10e0133e-c1aa-4ec2-aa68-49d9532a14dd",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "bc0fc1e8-763f-436a-9e77-53eef9ee0c90",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_89",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Whoa...there's actual \napartments. Actual,\nphysical apartments...\nthat aren't under\nconstruction. It's",
+          "amazing, isn't it?"
+        ],
+        "__section": "text",
+        "avatarId": "e1abbb64-5985-4841-a10d-b7c781813640",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "7923d857-15f8-4a13-b487-d9f2dcf522c4"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 14,
+  "_index": 0
+}

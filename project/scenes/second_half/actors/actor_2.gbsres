@@ -1,0 +1,132 @@
+{
+  "_resourceType": "actor",
+  "id": "a28e01c8-ad02-4406-8f86-f2332afd9a63",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "193ee6ed-83e1-4bf4-87c9-524d80834a02",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_67",
+  "script": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "64ee3d99-cd01-4e21-96e4-a7f8079d78f4"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_MUSIC_PLAY",
+            "args": {
+              "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+            },
+            "id": "1c34c8ec-d678-4d67-828a-c31bd12e88cb"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_SPRITE",
+            "args": {
+              "actorId": "$self$",
+              "spriteSheetId": "fc390625-0f71-40ba-86d3-0c9e65139859"
+            },
+            "id": "e81a619d-4356-4224-a0ee-6f682027e24d"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "OH MY GOD!!! THE \nSECOND HALF OF \nTHE CITY HAS \nFINALLY OPENED UP \nAGAIN!!!",
+                "THANK YOU, STRANGE\nCAT PERSON!!!"
+              ],
+              "__section": "text",
+              "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "f6ce9b15-83d1-42d4-9d5e-2041c4dc8657"
+          },
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": "2"
+            },
+            "id": "b69a93a8-e8ae-44ba-9228-de67b3ba9e58"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "53c3d900-c294-49ba-9733-55168602cd89"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2"
+            },
+            "id": "9505c29a-69a1-4c4d-8f26-1f65d0a54559"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "L0",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "1611a753-a98b-44ad-8d89-179dd3a096f0"
+          }
+        ]
+      },
+      "id": "49134d2f-cbf4-4ab0-9bd7-bfc9125588eb"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 17,
+  "y": 10,
+  "_index": 1
+}

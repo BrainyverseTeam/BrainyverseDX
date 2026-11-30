@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "f9c8a20e-5278-491d-ba0b-e8cad1483028",
+  "name": "skiddys house",
+  "symbol": "bg_skiddys_house",
+  "tileColors": "",
+  "filename": "skiddys house.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

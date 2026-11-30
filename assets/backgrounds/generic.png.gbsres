@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ab61f508-177a-4555-bef1-04192b23e11c",
+  "name": "generic",
+  "symbol": "bg_generic",
+  "tileColors": "",
+  "filename": "generic.png",
+  "width": 2,
+  "height": 2,
+  "imageWidth": 16,
+  "imageHeight": 16
+}

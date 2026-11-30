@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "38570746-071d-4248-84af-6bf761b9dc45",
+  "_index": 30,
+  "name": "Scene 31",
+  "backgroundId": "baf7eed0-63be-4470-97c7-7ceb290c33e6",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f10+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f12+00a0+0f280+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_31",
+  "x": 2256,
+  "y": 1960,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "de8bcc1a-1a57-45a0-a111-8b167cc3b40c"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "b542e6aa-4fcb-48c3-ba42-667440032195"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

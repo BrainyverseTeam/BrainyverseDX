@@ -1,0 +1,303 @@
+{
+  "_resourceType": "script",
+  "id": "937dbe8c-0986-44ff-8b1f-3dce72c4b9d5",
+  "name": "Receptionist",
+  "description": "",
+  "variables": {
+    "V0": {
+      "id": "V0",
+      "name": "Variable A",
+      "passByReference": true
+    }
+  },
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "Actor A"
+    }
+  },
+  "symbol": "script_5",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Do you have an\nappointment?"
+        ],
+        "__section": "text",
+        "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "721cae24-94a8-4a72-b86b-89622858baf5"
+    },
+    {
+      "command": "EVENT_CHOICE",
+      "args": {
+        "variable": "V0",
+        "trueText": "Yes",
+        "falseText": "No",
+        "__collapse": false
+      },
+      "id": "0db18019-6bdb-4fe7-a7ea-a9f5503d911c"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "V0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What name is it under?"
+              ],
+              "__section": "text",
+              "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "e33b89c4-a122-4023-8e30-2995f44132e7"
+          },
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "V0",
+              "items": 3,
+              "option1": "Brainy",
+              "option2": "Skiddy",
+              "option3": "Your name",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": false,
+              "layout": "dialogue"
+            },
+            "id": "e8c326b9-c801-47f9-8d5f-1b45d04e1cba"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "V0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "No...nothing under \nBrainy..."
+                    ],
+                    "__section": "text",
+                    "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+                    "minHeight": 4,
+                    "maxHeight": 7,
+                    "textX": 1,
+                    "textY": 1,
+                    "textHeight": 5,
+                    "position": "bottom",
+                    "clearPrevious": true,
+                    "showFrame": "true",
+                    "speedIn": -1,
+                    "speedOut": -1,
+                    "closeWhen": "key",
+                    "closeButton": "a",
+                    "closeDelayTime": 0.5,
+                    "closeDelayFrames": 30
+                  },
+                  "id": "7fa95733-2b5e-4537-ae55-784f2ea00adc"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "V0"
+                      },
+                      "valueB": {
+                        "type": "number",
+                        "value": 2
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "No...nothing under \nSkiddy..."
+                          ],
+                          "__section": "text",
+                          "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "79b2220b-8919-4ccc-be5a-9e89fdd6ecfa"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "What? My name? \nWhat's that supposed \nto mean? I'm so\nconfused that I'm\ntaking a break..."
+                          ],
+                          "__section": "text",
+                          "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "454a01b3-759e-4e8a-8509-3eea26cc809b"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "21",
+                          "value": {
+                            "type": "true"
+                          },
+                          "__collapse": false
+                        },
+                        "id": "72e132ee-5907-4802-9130-944a965190b4"
+                      },
+                      {
+                        "command": "EVENT_FADE_OUT",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "37287dae-6f5d-4dbb-a03b-5a0730417109"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_DEACTIVATE",
+                        "args": {
+                          "actorId": "0"
+                        },
+                        "id": "69aefab0-9cc4-437c-99e8-a88e7c386236"
+                      },
+                      {
+                        "command": "EVENT_FADE_IN",
+                        "args": {
+                          "speed": "2"
+                        },
+                        "id": "f3066d02-90c5-4658-860b-8a5ad13631be"
+                      }
+                    ]
+                  },
+                  "id": "ea8f075f-2294-4016-91f9-12899fafaa62"
+                }
+              ]
+            },
+            "id": "28f99d4d-bc84-4140-a702-45d27f63aa7e"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Come by again once\nyou have an \nappointment!"
+              ],
+              "__section": "text",
+              "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "cd452fb5-0612-4352-9bf4-76120486481f"
+          }
+        ]
+      },
+      "id": "238479d9-b04e-4be3-bd6f-cbfd260aa333"
+    }
+  ]
+}

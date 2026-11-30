@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "408fce64-bda7-4a91-bce5-c31aba8b6598",
+  "name": "city-hall-top-floor",
+  "symbol": "bg_city_hall_top_floor",
+  "tileColors": "",
+  "filename": "city-hall-top-floor.png",
+  "width": 20,
+  "height": 36,
+  "imageWidth": 160,
+  "imageHeight": 288,
+  "autoColor": true
+}

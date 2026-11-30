@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6e959449-d208-4c13-90f2-995e4df42fca",
+  "name": "city-houses",
+  "symbol": "bg_city_houses",
+  "tileColors": "00b40+",
+  "filename": "city-houses.png",
+  "width": 80,
+  "height": 36,
+  "imageWidth": 640,
+  "imageHeight": 288,
+  "autoColor": true
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "5c599610-431f-4ce0-b879-ca4ec4e99416",
+  "name": "hardhat",
+  "symbol": "sprite_hardhat",
+  "states": [
+    {
+      "id": "6a061a44-dfad-460b-9866-a2086de15b1f",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "4cffb04c-f789-440b-b031-c02ac451d6d5",
+          "frames": [
+            {
+              "id": "43dfc57d-b7f8-48e0-bc68-e6c85d6a9e69",
+              "tiles": [
+                {
+                  "id": "9b43ab99-d25b-4d5c-9952-1d3a8a6d2e14",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "26a791af-dd93-4174-ac31-c3b46b66c7dc",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "26da6a51-7596-4091-93d7-1d1750e90a22",
+          "frames": [
+            {
+              "id": "b21feb3f-833c-47ba-b5ed-5220569a06e9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c705db3b-7292-4d4b-9319-6dc54bc57d64",
+          "frames": [
+            {
+              "id": "bc853400-f469-4b44-9374-e6270863d03b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4077d96f-b387-405b-a3a7-b0aa73763b3f",
+          "frames": [
+            {
+              "id": "88b625cb-c89c-4f57-84c3-55e17bc41e7c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7491e9bd-5a4f-4c2f-81c1-01d84be9dc2a",
+          "frames": [
+            {
+              "id": "ac610e19-f936-4fda-b955-936d2dc05dfe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8c2297d-a6f2-47f6-9229-de0a95b40ab5",
+          "frames": [
+            {
+              "id": "4a686f7e-8018-4270-a793-f87f807e68ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "28c34de7-d64d-4ae6-9df1-251be0c97547",
+          "frames": [
+            {
+              "id": "4d5c01fa-f337-450a-87c6-e52fb3e3fc70",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ada6a6ee-f733-46b2-8ad9-22e33888832e",
+          "frames": [
+            {
+              "id": "bc271627-3080-4776-be6c-922c51a4fd0c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "hardhat.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "5a6df1f05245c8cb6a307218f6927673c8a40da5"
+}

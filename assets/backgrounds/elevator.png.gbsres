@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "4b2e67d3-0513-4565-bc76-e918bd3eee7b",
+  "name": "elevator",
+  "symbol": "bg_elevator",
+  "tileColors": "",
+  "filename": "elevator.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

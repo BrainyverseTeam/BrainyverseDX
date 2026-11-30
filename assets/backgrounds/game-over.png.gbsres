@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "70f218ad-94ba-4aa4-8f20-608317c37246",
+  "name": "game-over",
+  "symbol": "bg_game_over",
+  "tileColors": "",
+  "filename": "game-over.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

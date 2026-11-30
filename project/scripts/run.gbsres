@@ -1,0 +1,58 @@
+{
+  "_resourceType": "script",
+  "id": "68f716c2-f983-4a9b-ab18-fb1475e0d607",
+  "name": "Run",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_7",
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "b"
+              ],
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "$self$",
+                    "speed": 2
+                  },
+                  "id": "5ecaf8b7-2b51-4739-9f6e-47c83865cf02"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "args": {
+                    "actorId": "$self$",
+                    "speed": 2
+                  },
+                  "id": "d570e440-c20b-4568-bcc7-c9cc72807f1b"
+                }
+              ]
+            },
+            "id": "6ed3a7ae-154e-4a9a-afc8-46d30ebbda57"
+          }
+        ]
+      },
+      "id": "049ada11-c7ac-4a9f-9ddb-11bc9d16381b"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6a31b9bd-6906-44ab-acf5-202c6ef40351",
+  "name": "entry",
+  "symbol": "bg_entry",
+  "tileColors": "005a0+",
+  "filename": "entry.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288,
+  "autoColor": true
+}

@@ -1,0 +1,73 @@
+{
+  "_resourceType": "scene",
+  "id": "eb8b25ce-e4e4-482d-8c00-eb4931e8aeff",
+  "_index": 11,
+  "name": "Void",
+  "backgroundId": "d249af56-a827-49e3-8313-d5d75cd4ea3b",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "005a0+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_12",
+  "x": 1360,
+  "y": 568,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "f8c5bb42-3602-4f04-918b-27406233111b"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "60cf6e0f-bd4d-4980-8b3b-007a29e4a1d2"
+      },
+      "id": "61631e2e-cf97-490e-8820-ed864b98bca0"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "TIP: You can press\nSTART at anytime\nto save!"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "60c3e2d9-9681-45be-820c-e39fb9c92dbe"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "3d176c5a-0440-4bf4-bf75-196b2c98e29d"
+}

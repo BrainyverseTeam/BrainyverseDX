@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "7308c2af-7e02-4569-909b-a9e438359671",
+  "name": "blank",
+  "symbol": "bg_blank",
+  "tileColors": "07168+",
+  "filename": "blank.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

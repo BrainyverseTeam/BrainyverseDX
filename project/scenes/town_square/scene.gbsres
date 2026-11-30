@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "3f1e8ff9-176a-4788-9fed-b3b900163c2b",
+  "_index": 16,
+  "name": "Town Square",
+  "backgroundId": "5a32889f-d0c8-4b3e-96e5-5fc2720210b2",
+  "tilesetId": "",
+  "width": 40,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f10+008+0f20+008+0f12+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0010+0f4+0010+0f4+0010+0f5+00f+0f4+00f+0f6+00f+0f4+00f+0f6+00f+0f4+00f+0f6+00f+0f4+00f+0f6+00f+0f4+0011+0f2+0011+0f4+0011+0f2+0011+0f4+0011+0f2+0011+0f4+0011+0f2+0011+0f4+0024+0f4+0024+0f2+0050+0f2+0026+0f2+0026+0f2+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f12+008+0f20+008+0f10+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_17",
+  "x": 968,
+  "y": 1184,
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "e918eaf7-73cf-4158-9ad1-2dd7cf5ad705"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "053a591c-a811-400c-a1b0-1ce6264294ed"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

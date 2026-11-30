@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "70ddb3e0-2dde-4ba6-b2dc-64947325cc20",
+  "name": "building",
+  "symbol": "tileset_building",
+  "width": 2,
+  "height": 2,
+  "imageWidth": 16,
+  "imageHeight": 16,
+  "filename": "building.png"
+}

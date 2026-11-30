@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "994853da-2d7f-49ce-b580-1edf20306e78",
+  "name": "girl",
+  "symbol": "sprite_girl",
+  "states": [
+    {
+      "id": "594539f1-7c1f-4591-889d-3a7527ae9c35",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "ba25db54-4ecc-46b8-86d6-d3721243339a",
+          "frames": [
+            {
+              "id": "adf58527-2d6b-469a-970b-28e2bb4e0396",
+              "tiles": [
+                {
+                  "id": "31123959-37c5-4cb4-b1fa-afc223d55d63",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a117c4ea-fc91-46a9-9de3-2b9bb887091d",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2339a94f-f921-4416-8097-051d3cdb7c31",
+          "frames": [
+            {
+              "id": "4f9f0027-3ecf-4a95-9771-9f59079b3ddc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ada4b86-73b1-44fb-8d2f-e5b1c7ecdf20",
+          "frames": [
+            {
+              "id": "c05887b6-e4f0-4b85-89c1-0866563995a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c16768d-f377-448d-8845-3dea13ef912b",
+          "frames": [
+            {
+              "id": "6ecab389-4d12-42f3-b6d2-a77fa519e482",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46908d89-c45a-4095-ac68-bf854369f0d3",
+          "frames": [
+            {
+              "id": "26952ab3-a7f8-4005-bae7-997a56f36b88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "241cac0f-41ee-44e7-9576-c15e464eb7d8",
+          "frames": [
+            {
+              "id": "f6ed4a47-d969-45ec-9af6-1190c3d238c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8a0479a2-d5d9-41b8-bd0f-11b8be6aeb7e",
+          "frames": [
+            {
+              "id": "516df847-c09a-4340-8e9e-49969c50ff8f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5d13a25-f435-4f70-a78d-cc5ba65f1fb8",
+          "frames": [
+            {
+              "id": "69e55609-0561-47bc-a6d2-4d204fab3da1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "girl.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "ddc416b9db201aba1ec7daf2a3c6ce80b3d5b702"
+}

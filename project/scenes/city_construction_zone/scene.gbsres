@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "c0d929ec-f667-41dd-9677-f37aeadca7b1",
+  "_index": 17,
+  "name": "City Construction Zone",
+  "backgroundId": "c73786b4-4e3d-4b33-a994-3f695cca7108",
+  "tilesetId": "",
+  "width": 80,
+  "height": 36,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f144+0048+0f8+0048+0f8+006+0f2+004+0f4+006+0fa+004+0fa+008+0f2+0010+0f8+006+0f2+004+0f4+006+0fa+004+0fa+008+0f2+0010+0f8+006+0f4+002+0f4+006+0fa+004+0fa+0012+0f2+006+0f8+006+0f4+002+0f4+006+0fa+004+0fa+0012+0f2+006+0f8+006+0fa+006+0fa+006+0f8+001a+0f8+006+0fa+006+0fa+006+0f8+001a+0f8+006+0fa+006+0fa+004+0fa+008+0f2+0010+0f8+006+0fa+006+0fa+004+0fa+008+0f2+0010+0f8+006+0fa+006+0fa+004+0fa+00e+0f2+00a+0f8+006+0fa+006+0fa+004+0fa+00e+0f2+00a+0f4+0046+0f2+004+0f4+0046+0f2+004+0f4+004c+0f4+004c+0f8+0048+0f8+0048+0f8+0048+0f8+0048+0f8+0036+0f2+0010+0f8+0036+0f2+0010+0f8+0040+0f2+006+0f8+0040+0f2+006+0f8+0048+0f8+0048+0f8+0048+0f8+0048+0f144+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_18",
+  "x": 1288,
+  "y": 1200,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cc2bb638-05af-4293-b29e-e378cc32abd8"
+      },
+      "id": "f76bc266-9e73-4da3-a0c0-d67172352430"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "3f8c1b55-c68f-4b43-849c-6a4e98574680"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

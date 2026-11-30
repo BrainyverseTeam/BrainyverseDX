@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "8ec747e5-a90f-410a-841d-86084a1a0aa9",
+  "_index": 23,
+  "name": "Strange House Outside",
+  "backgroundId": "a2e7a1d0-3f6e-4da4-bf38-1aa72f20907d",
+  "tilesetId": "",
+  "width": 40,
+  "height": 20,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0f52+0024+0f4+0024+0f4+0024+0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f9+00!0f4+001a+0f3+002+0f4+00!0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f4+0024+0f14+004+0f24+004+0f12+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_24",
+  "x": 1448,
+  "y": 1536,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cc2bb638-05af-4293-b29e-e378cc32abd8"
+      },
+      "id": "bc51bda5-2789-49de-ae70-f8629c199cc3"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "c616aed1-df56-420b-8de4-40a016284b5c"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

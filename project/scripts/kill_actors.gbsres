@@ -1,0 +1,48 @@
+{
+  "_resourceType": "script",
+  "id": "1a767d1c-efee-4354-b82b-b313a4ca1c12",
+  "name": "Kill Actors",
+  "description": "",
+  "variables": {},
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "Actor A"
+    },
+    "1": {
+      "id": "1",
+      "name": "Actor B"
+    }
+  },
+  "symbol": "script_9",
+  "script": [
+    {
+      "command": "EVENT_FADE_OUT",
+      "args": {
+        "speed": "2"
+      },
+      "id": "901d33db-4207-4aee-b58c-d8327c6da69d"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "1"
+      },
+      "id": "db1e82eb-778a-4a9d-88e7-b795f61e9cbf"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "0"
+      },
+      "id": "b47df63c-0c61-4e07-8994-e03859fc1b29"
+    },
+    {
+      "command": "EVENT_FADE_IN",
+      "args": {
+        "speed": "2"
+      },
+      "id": "1c234e51-4261-4193-bb88-108d0c02b997"
+    }
+  ]
+}

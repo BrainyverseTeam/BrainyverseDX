@@ -1,0 +1,58 @@
+{
+  "_resourceType": "script",
+  "id": "4dbefbc5-2d8e-4dff-827c-fb53c382b989",
+  "name": "MiniSynth Incorrect",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_2",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Ah, how unfortunate. \nIncorrect."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "948907b8-e808-4263-bdb0-03e58a64bba0"
+    },
+    {
+      "command": "EVENT_RESET_VARIABLES",
+      "args": {},
+      "id": "c92b72b1-03f7-4f63-906b-60befd033fd8"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "446d5de1-1b2f-4d33-87b6-3acbd6600d72",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "c2cd54d0-230c-4b31-a3f9-fddf497823ab"
+    }
+  ]
+}

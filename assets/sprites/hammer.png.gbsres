@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "acd603f6-472d-489c-a055-bd97129ad78e",
+  "name": "hammer",
+  "symbol": "sprite_hammer",
+  "states": [
+    {
+      "id": "58236758-ed27-4e3b-8bdc-c7c658bc374c",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "13216740-e603-4163-9278-e96b41a3327a",
+          "frames": [
+            {
+              "id": "736ab732-9f94-41ee-8f6b-e16a27ed2c66",
+              "tiles": [
+                {
+                  "id": "36b82e9c-9099-4b33-bc6b-55dd6d8f85a2",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d139895a-2870-40a6-8312-8bc50b6416f7",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dd3dd2de-9184-4e96-ba1d-9bf9fe9380b4",
+          "frames": [
+            {
+              "id": "78710f75-3549-441d-a4c7-baee45c3660e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c2c52193-cdfd-4697-bd47-5d8564f902e4",
+          "frames": [
+            {
+              "id": "03c10850-de34-4ccf-a17f-38131e3f5929",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9163f2d-25d1-4530-8ff3-91da3b617793",
+          "frames": [
+            {
+              "id": "d2125bf6-e575-41e0-a156-861351d51686",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70ea55ad-9782-415d-b7dd-f8bc94d1af8a",
+          "frames": [
+            {
+              "id": "faa95fed-4d41-407f-a2c5-81bff4b00328",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b960e3b-a758-46f2-ae5f-c1b827470f21",
+          "frames": [
+            {
+              "id": "86fd5006-3f32-4ee7-bb45-5bfaba575bba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22d1d158-59ef-4ecb-b58a-3166f2f02625",
+          "frames": [
+            {
+              "id": "4996d238-ce64-475a-aa3e-6fecd2bb22d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed4c4ce6-43cf-4359-a71d-108d22dec36d",
+          "frames": [
+            {
+              "id": "d39f3578-59ab-4b45-9a82-a92138bbe866",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "hammer.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "68c6c6f67de026f2a7f7cdf0bc0f9918936250fd"
+}

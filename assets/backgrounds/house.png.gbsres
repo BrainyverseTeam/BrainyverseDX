@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "cede7c76-f00d-4e80-a30d-6a79357e1a0e",
+  "name": "house",
+  "symbol": "bg_house",
+  "tileColors": "",
+  "filename": "house.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

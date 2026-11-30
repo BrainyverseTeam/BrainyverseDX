@@ -1,0 +1,55 @@
+{
+  "_resourceType": "actor",
+  "id": "c338afea-386b-421d-8819-d80c3ef7c2fc",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "994853da-2d7f-49ce-b580-1edf20306e78",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_113",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I'm so tired...But I'm\nwaiting for the time\nfor my appointment!\nIt's only in...5 weeks!"
+        ],
+        "__section": "text",
+        "avatarId": "9e3c5acb-3d5d-4572-81b5-5ce58f6293f7",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "0bfc1fe2-de82-4663-b5e0-64252ed62626"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 4,
+  "y": 3,
+  "_index": 2
+}

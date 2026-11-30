@@ -1,0 +1,530 @@
+{
+  "_resourceType": "actor",
+  "id": "631c8a81-14d9-4468-8e1d-5590d38e51f4",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "f68a8542-e1ee-4f72-b196-9acdca93ea2e",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_11",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Hey, Brainy!  Been a\nwhile, hasn't it? "
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": false
+      },
+      "id": "53f9dca9-70a5-4d5c-8db6-a448fadf948e"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Yeah...I don't \nreally come to the\ncity too often. \nAnyways, you did say \nyou were gonna",
+          "invite me? Why?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "5da2b60c-1525-493c-8e01-6bdc4004beef"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Oh, yes! I \nremember when you \ntold  me about \nMiniSynth. I found \nsomething!"
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "7ae3c8c4-1967-44d0-9b79-b5303e271eeb"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Really? That's...\ncrazy! What'd you \nfind?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "11cc4f0c-21ba-458a-b112-097bc1dad099"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Him. I found him."
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "02efc0a6-52b3-450f-a7e2-f2af26890316"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Wait...really? How?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "00a18a11-fd6d-4e50-9f35-5f55bb83289e"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Doesn't matter. All\nthat matters is that \nyou can now get \nrevenge on what \nhappened all those",
+          "years ago.."
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "676b1c53-f861-485c-aeda-c771d75bd969"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Well, let's do this! \nWhere did you find\nhim?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "31083bc1-1042-43f5-ad22-bb163844f203"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Well, I guess saying I\nfound him was\nmisleading. What really\nhappened is...is he\nfound me..."
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "22c58950-444a-4578-a581-871780588ee9"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Oh no. He's trying to\nget you involved. We\ncan't allow him\nto."
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "73f9b842-d223-4611-880b-df239e67d831"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "It's too late for that\nI think it's best if we\ndo this together..."
+        ],
+        "__section": "text",
+        "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "dfccdce2-e3bf-4148-9aa4-d5be33d399e5"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "eb8b25ce-e4e4-482d-8c00-eb4931e8aeff",
+        "x": {
+          "type": "number",
+          "value": 19
+        },
+        "y": {
+          "type": "number",
+          "value": 35
+        },
+        "direction": "up",
+        "fadeSpeed": "2"
+      },
+      "id": "59db4d19-0d9c-44a2-8423-b44949a1396d"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "cb8196d0-7576-48e9-b5ff-99d1012b5921"
+      },
+      "id": "69195800-ff4c-44d8-9386-6980dc0084bf"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "7"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Brainy? What just \nhappened?! Was it\nhim?"
+              ],
+              "__section": "text",
+              "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "5cd25de4-6ec2-4c3b-8d46-81572810e5ed"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Yeah...I only have a \nlittle bit of time left \nbefore he'll do it \nagain. I was able to \nbuy myself some time.",
+                "He wants to\nkill both you and I.\nWe need a plan."
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "1dbfcd92-b81e-49ec-8cc5-f13fd42b5bd5"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Oh...that's...terrible...",
+                "Well, let's do \nthis! We only have so\nmuch time! We should\ngo to the mayor!\nLet's go to the city",
+                "hall! Let's go!"
+              ],
+              "__section": "text",
+              "avatarId": "667c73db-6aa0-48d5-84e6-6295100416ac",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "c30291dd-f42e-4431-857f-242074abc852"
+          },
+          {
+            "command": "EVENT_FADE_OUT",
+            "args": {
+              "speed": "2"
+            },
+            "id": "604e0868-0918-4932-a033-70986e9ecb07"
+          },
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "e82873c2-ef38-4486-842b-265a5298b86e"
+          },
+          {
+            "command": "EVENT_FADE_IN",
+            "args": {
+              "speed": "2"
+            },
+            "id": "37f0b3e8-82e9-4c7e-a0d4-58ea6aee13f9"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Skiddy joined your\nparty!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "f8fc3e03-a6aa-4a2f-8f8f-cbdc1958c388"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "8",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "e2f29167-56fc-4567-8056-3070617b63a5"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "false"
+              }
+            },
+            "id": "6f1be49e-e883-443c-8337-1b471ccbd837"
+          }
+        ],
+        "false": []
+      },
+      "id": "1e3318c5-3800-4b01-8af9-863ec2b1091c"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "8"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "7fe684e2-cab4-46b9-a08d-262cde32a710"
+          }
+        ],
+        "false": []
+      },
+      "id": "8c53e4c8-8bfe-4125-9988-cc5193d655f8"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 9,
+  "_index": 0
+}

@@ -1,0 +1,56 @@
+{
+  "_resourceType": "actor",
+  "id": "3dc45281-7cda-4f26-ab42-895f3301f982",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5c599610-431f-4ce0-b879-ca4ec4e99416",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_108",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I'm here to petition\nthe city to fix the\nmess that is it's \nconstruction sites.\nI've been doing this",
+          "for years..."
+        ],
+        "__section": "text",
+        "avatarId": "be615837-48e2-4b6b-b8f7-7bf2bb4f5cad",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "d6e7350f-1153-48ba-9c08-c167694d4bc7"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 7,
+  "y": 8,
+  "_index": 1
+}

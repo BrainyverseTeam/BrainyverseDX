@@ -1,0 +1,162 @@
+{
+  "_resourceType": "actor",
+  "id": "5d81e84b-d246-41f0-9cd9-263d0771ac07",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "4b097acd-6f87-4f7d-86f2-87531752d590",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_19",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "9"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Hey...your neighbor \ndoesn't seem to like\nyou all that much."
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "43bae149-8bb4-44f4-a2cd-f1ab6c7d3b29"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Yo yo yo! Why should I\ncare what other\npeople think? I'm rich!"
+              ],
+              "__section": "text",
+              "avatarId": "fc0f1ab3-895b-4b92-9d8e-e563b025bc39",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "bc547b44-fd16-4159-ba86-60eb77ac9a35"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "...sigh..."
+              ],
+              "__section": "text",
+              "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "471d9cd5-3b36-43d1-844e-b8e91728d08e"
+          },
+          {
+            "command": "EVENT_INC_VALUE",
+            "args": {
+              "variable": "9"
+            },
+            "id": "b3eba208-99cc-4d4b-bffb-32e958d534ec"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Yo yo yo! I'm super \nrich! You can tell by \nmy sunglasses!"
+              ],
+              "__section": "text",
+              "avatarId": "fc0f1ab3-895b-4b92-9d8e-e563b025bc39",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "f001ae5a-a07a-451a-b367-c478a47f5daa"
+          }
+        ]
+      },
+      "id": "32af4a70-880c-48d4-8f12-9b762adb5b87"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 48,
+  "y": 12,
+  "_index": 4
+}

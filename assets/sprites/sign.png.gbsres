@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "c0c37c47-0b18-4daf-abea-07857593c30b",
+  "name": "sign",
+  "symbol": "sprite_sign",
+  "states": [
+    {
+      "id": "e2962a23-3a8a-4b6c-863b-4fb7d78b8eff",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e42c0f3b-736d-4cb1-9587-cf2f44edf40d",
+          "frames": [
+            {
+              "id": "a120c5c3-ea39-47cd-afc6-d46e20f9a2b3",
+              "tiles": [
+                {
+                  "id": "c77768a4-73c7-467c-a1de-f32ce74d24e9",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "71d80433-8ca4-4da9-a69a-a1ba2a49b88d",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dcd2143d-dcc2-4b6a-8dbb-f29ca1031286",
+          "frames": [
+            {
+              "id": "4d0fe397-91f0-4e46-867a-4969262ba6de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d13961ff-9bc3-465a-b365-5e91cf8b3607",
+          "frames": [
+            {
+              "id": "b15d1f5e-dbfa-48fb-99f7-e9025910e6eb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f18a77a-537f-44fd-8f71-a541f19b3d57",
+          "frames": [
+            {
+              "id": "961cb078-b3d6-4186-8b29-5661932c0472",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "115b90cf-b2d3-4ff5-8a49-8442b9a5f9f6",
+          "frames": [
+            {
+              "id": "8e931b35-2d1c-4629-b541-f17ab97b4086",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6a052d1a-72d8-4ac8-8438-e540232236ed",
+          "frames": [
+            {
+              "id": "7ae926cd-519e-4cb1-b135-cdeab946289d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51054cec-c0ea-446b-a4f0-0905eaf3480e",
+          "frames": [
+            {
+              "id": "5743887c-067d-4343-92b2-55c298a3bf83",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a3f0f75-dbdf-47ba-9cfd-f9167eaada3f",
+          "frames": [
+            {
+              "id": "44d5b360-d438-4986-bdf4-b2e4e0f27ba8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sign.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "ca67ac94634474738ba74390e23140ff8e5454bc"
+}

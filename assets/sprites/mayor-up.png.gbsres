@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "d54fccf9-896b-4c08-bc9f-179dbb153923",
+  "name": "mayor-up",
+  "symbol": "sprite_mayor_up",
+  "states": [
+    {
+      "id": "31a39164-5729-4a05-802d-0323a83d0c33",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e7757f6e-9f6f-4216-b947-59278b9e907a",
+          "frames": [
+            {
+              "id": "cf1656cb-f640-4407-836a-d07d71f4a29d",
+              "tiles": [
+                {
+                  "id": "4740fa41-a227-477f-b725-dfca9039dde7",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "893ecdbb-d49c-4449-ac3e-fd1240c327da",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 2,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "84ecd10e-7cf0-4d08-b945-38f29391af40",
+          "frames": [
+            {
+              "id": "ac2d26f5-f0b7-49d4-8eff-b439ab55eadc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61115bb5-32b7-4672-a04f-0ac3380cabeb",
+          "frames": [
+            {
+              "id": "daf1a552-1b4c-4ac3-b131-7b3d29d55c69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d1755b4f-6840-4ae5-bff5-56a7d14e4f3e",
+          "frames": [
+            {
+              "id": "83da663e-d230-4829-8975-a13a75531f22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b51c6834-3701-49f9-b0da-c5ff03134d9c",
+          "frames": [
+            {
+              "id": "0e88aa43-8f19-490e-8c6c-ddcb36cd09c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8fa2317f-2cbd-4dcc-990c-4c26d926ed1e",
+          "frames": [
+            {
+              "id": "446debbe-03fa-47fd-a299-f8553d1322a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80961cdb-8703-4f57-aeef-5eea1da792b7",
+          "frames": [
+            {
+              "id": "4bad5d7c-040d-45d9-9c97-5b5aa879525e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "50cc54a0-536b-42b5-babc-7c78dd87b2a0",
+          "frames": [
+            {
+              "id": "a11f7c2b-3ccd-4993-8d8b-297cc1740cbb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mayor-up.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "f2a04468538bc21cb74c48687836715e1b7ddb90"
+}

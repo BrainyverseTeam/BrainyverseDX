@@ -1,0 +1,511 @@
+{
+  "_resourceType": "actor",
+  "id": "b41b69c8-08e3-40cb-b107-953520d711d0",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5786e154-7ff2-4c82-aced-f0fd36e0a3df",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_13",
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "fbb5b919-e837-4bbe-bf73-006d62601076"
+      },
+      "id": "e7377bd0-cb26-403a-85b4-00abf43260f2"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Haha...Seems \nthat friend of yours \ntold you something I \ndidn't want you to \nknow! Doesn't matter.",
+          "I'll just kill you. Like\nI should've done all\nthose years ago. I\nwas sloppy. Oh, and \nyour friend too! Oh, I ",
+          "can't kill you yet, can \nI? No, no. We need\nto have some fun\nfirst."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "8e37a141-71a3-4af2-8794-ba8d7f3cc35f"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "What do you want, \nMiniSynth?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "892f83d5-7716-4215-86bf-0daeb9c80295"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Nothing much. I just\nwant to play a couple \ngames with you!"
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "33fabbf3-c899-41e5-8512-a06ce1d6acb6"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "If I do  so...can you \npromise me\nsomething...can you \npromise me that you \nwon't hurt my friends,",
+          "my girlfriend, \nanybody."
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "a2e340d4-978b-4f77-a002-569802b9340a"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "60cf6e0f-bd4d-4980-8b3b-007a29e4a1d2"
+      },
+      "id": "278be4e9-e18f-48e0-8d55-08306a3f04e3"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Let the games\nbegin!",
+          "GAME 1:\nMultiple Choice",
+          "Question 1:\nI am your god."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "7d41f3f2-9d3c-4d61-9b0c-6cf4527dbd56"
+    },
+    {
+      "command": "EVENT_CHOICE",
+      "args": {
+        "variable": "L0",
+        "trueText": "True",
+        "falseText": "False"
+      },
+      "id": "06c1befa-b3eb-4e60-8419-9e9cabf5d8ae"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Correct! "
+              ],
+              "__section": "text",
+              "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "4b962bd7-17f7-4f25-8343-4ea5ac318bd8"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "4dbefbc5-2d8e-4dff-827c-fb53c382b989"
+            },
+            "id": "907161b6-6cd5-404e-8a88-fac9325e2edc"
+          }
+        ]
+      },
+      "id": "2ec7b56e-c336-4ce3-910c-d196632bc3d1"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "You know what? A quiz\nis SO boring. How \nabout...something else.\nBut what? Hm...I really\ndon't know."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "5dbc9bc2-8a03-4557-a4dc-836c8fb013da"
+    },
+    {
+      "command": "EVENT_MUSIC_STOP",
+      "args": {},
+      "id": "cad19141-22ff-411d-8f5b-c7000aa66717"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Well..."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "85a89e6d-14c5-4351-af83-22c4df56d29c"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "fbb5b919-e837-4bbe-bf73-006d62601076"
+      },
+      "id": "09ffb8c8-b7cc-4ebd-9b5b-166c0517d36a"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Back to the \noriginal plan! Are you\nready?"
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "4bab6fbc-18cc-4428-af31-0a10fa0aa343"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Who'd be ready to die?"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "4dfdb59e-7ecb-4a96-a16d-e00c589aba25"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Good point. Hmm...what\nto do...Well, I suppose\nI  can just kill you \nanyways!"
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "27b9c37c-87fd-4f36-88ee-b4c4373f09b6"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "60cf6e0f-bd4d-4980-8b3b-007a29e4a1d2"
+      },
+      "id": "826c9478-af26-4980-8d40-cd3209995dfc"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Oh! I have a solution \nto our little problem!"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "3bfb2f14-6f25-4eb4-8986-89839a31ee20"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Oh? What is that?"
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "57c37fb6-6118-4a52-8bf7-55c408b04e8b"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Spare me for a \nmoment, let me go \nback to my life for a\nbit, and then once \nyou've come up with ",
+          "the perfect game, \nbring me back here!"
+        ],
+        "__section": "text",
+        "avatarId": "ad8f3f69-c278-4cc6-a319-9e6ef3946e91",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "9961e2b8-2e8b-4629-adec-12fc3dc572ec"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "...That's...a",
+          "wonderful idea! I'll \nteleport you back now."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "ca4f9859-fa95-40c8-8e42-c6a237482eb1"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "7",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "6877a3e1-e8be-4b94-94ec-0b859e99a286"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "cc3bfe7c-9536-4117-9728-40cbabc07887",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "up",
+        "fadeSpeed": "2"
+      },
+      "id": "201b4c93-bf3d-4149-99be-392dc724429f"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 4,
+  "_index": 0
+}

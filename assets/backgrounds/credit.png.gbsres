@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "4cb5923b-bdb0-433a-b641-4022c9faac9f",
+  "name": "credit",
+  "symbol": "bg_credit",
+  "tileColors": "",
+  "filename": "credit.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

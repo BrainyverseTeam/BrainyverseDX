@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "62d6c841-b392-49e2-8bc9-ae876ac4857d",
+  "_index": 15,
+  "name": "ANOTHER DEADEND",
+  "backgroundId": "bf4aa7ee-fe26-4acb-810d-02c204c080a9",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "c467322a-5578-492d-b8eb-8d708fe9beca",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "collisions": "0fa0+0012+0f2+0012+0f2+0012+0f2+0012+0f7a+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_16",
+  "x": 1288,
+  "y": 936,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "f27d5a9f-6919-4c8c-b103-90fd27d2d693"
+      },
+      "id": "a3cef22c-c72a-449f-be73-9f93bb508a59"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "cbca4cc6-aff5-470b-b801-7b320942ac2d"
+      },
+      "id": "b4ffe0a7-53d0-4a94-998a-3d55a5c8586e"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

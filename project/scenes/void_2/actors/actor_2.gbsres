@@ -1,0 +1,78 @@
+{
+  "_resourceType": "actor",
+  "id": "0fb6888b-e85d-4ffd-993d-b644f0d0e731",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5786e154-7ff2-4c82-aced-f0fd36e0a3df",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "symbol": "actor_131",
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Well...hello Brainy.\nBelieve it or not, but\nthis is the end of the\ndemo. It's been fun,\nbut it's time for us",
+          "to say goodbye...for\nnow. I'll restart the\ngame for you."
+        ],
+        "__section": "text",
+        "avatarId": "ed2aa9c9-6b44-4823-b484-e6731465483c",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "d41e7d89-1ebd-41af-b17e-736d14b6c082"
+    },
+    {
+      "command": "EVENT_RESET_VARIABLES",
+      "args": {},
+      "id": "7f71d7e7-92e5-45d3-a712-007920734b08"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "6e0cbfaf-e649-49a7-bd78-aa9fd33864ad",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "f61f9fc3-ccd0-4dc8-a3f5-8475e3156d82"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 3,
+  "_index": 1
+}

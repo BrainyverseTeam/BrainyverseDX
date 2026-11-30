@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "43976267-948c-4d9c-9ce9-e0fb637bed74",
+  "name": "apartments-right",
+  "symbol": "bg_apartments_right",
+  "tileColors": "",
+  "filename": "apartments-right.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288,
+  "autoColor": true
+}
